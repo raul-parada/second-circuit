@@ -1,0 +1,130 @@
+\chapter{Panel records}\label{app:records}
+\section{Decision matrix}
+Table~\ref{tab:matrix} reproduces the workbook votes. Initial support is given in models and runs. A digit after C is the severity assigned by that confirming model. R denotes rejection and U an unsure vote. The denominator for the first two counts is five models and 15 runs respectively.
+\begin{table}[htbp]\centering\tighttable
+\caption{Round~1 support and the complete Round~2 decision matrix}\label{tab:matrix}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}\toprule
+ID & Screen & Models & Runs & ChatGPT & Claude & DeepSeek & Gemini & Mistral\\\midrule
+I01 & A02 & 3 & 5 & C1 & C1 & C1 & C1 & U\\
+I02 & A03 & 1 & 2 & C2 & C3 & C2 & C2 & C1\\
+I03 & A03 & 2 & 4 & R & C1 & R & C1 & C1\\
+I04 & A03 & 2 & 2 & R & R & C1 & C1 & C1\\
+I05 & A04 & 4 & 8 & C2 & C2 & C2 & C1 & C1\\
+I06 & A04 & 1 & 1 & R & U & C1 & C1 & R\\
+I07 & A04 & 1 & 1 & U & R & R & R & C1\\
+I08 & A05 & 2 & 6 & C2 & C2 & C2 & C1 & C1\\
+I09 & A05 & 1 & 2 & R & C1 & C1 & C1 & C1\\
+I10 & A06 & 2 & 4 & C2 & C2 & C2 & C2 & C1\\
+I11 & A06 & 4 & 8 & C1 & C2 & C2 & C1 & C1\\
+I12 & A09 & 2 & 5 & C2 & C2 & C2 & C2 & C1\\
+I13 & A09 & 1 & 1 & R & C1 & C1 & C1 & U\\
+I14 & B01 & 4 & 11 & C1 & C2 & C2 & C2 & C2\\
+I15 & B01 & 1 & 1 & R & C1 & C1 & C1 & C1\\
+I16 & B01/C01 & 2 & 6 & C2 & C2 & C2 & C2 & C2\\
+I17 & B01/C01 & 2 & 4 & C2 & C3 & C2 & C2 & C2\\
+I18 & B02/C02 & 1 & 1 & R & R & C1 & R & U\\
+I19 & C01-C03 & 1 & 2 & R & R & C2 & C1 & R\\
+I20 & C01/C03 & 1 & 1 & R & C1 & C2 & C2 & C1\\
+I21 & C03 & 4 & 9 & C1 & C2 & C1 & C1 & C1\\
+\bottomrule\end{tabular*}\end{table}
+
+\clearpage
+\section{Additional suggestions}
+Table~\ref{tab:added} records proposals as submitted. They are outside the 21 candidates. A stated overlap links a suggestion to an earlier issue and does not transfer its votes.
+\begin{table}[htbp]\centering\tighttable
+\caption{Unvoted suggestions, reporting platforms and proposed overlaps}\label{tab:added}
+\begin{tabularx}{\linewidth}{@{}lL{.13\linewidth}YL{.16\linewidth}cl@{}}\toprule
+ID & Screen & Suggestion as recorded & Source & Sev. & Link\\\midrule
+N01 & B01/B02 & B02 has a 'Review summary' button behind the dialog that B01 lacks, so the route to conclude Case B is unclear. & ChatGPT,\newline Claude & 2 & I10\\
+N02 & B01 & The list titled 'Known and unknown facts' contains only known facts; no unknown item is listed. & Mistral & 1 & I14\\
+N03 & A05 & A05 does not list the unknown cost, parts and environmental benefit (the 'Still unknown' list appears only in A06). & Claude & 2 & I12\\
+N04 & A03 & The safety question does not say that 'None reported' is only the user's report, or that a reported concern leads to no recommendation. & DeepSeek & 2 & I02\\
+N05 & B02 & The B01/B02 progress counter is the same (05/08) for the outcome and the dialog. & DeepSeek & 1 & I18\\
+N06 & B01-C03 & Current answers and header lines differ across cases (Case C omits 'Short battery life' and the identification line). & Gemini & 1 & I09\\
+N07 & B01 & The unranked options are a block of small grey lines with no clear heading or list structure. & Claude & 1 & ---\\
+\bottomrule\end{tabularx}\end{table}
+
+The claims should be checked against the images before any revision. For example, B01 includes \emph{Safety: Not sure} (N02) and an explicit heading for the unranked options (N07). C01 and C03 show short battery life and manual identification (N06). These qualifications leave the recorded suggestions unchanged.
+
+\clearpage
+\section{Run log and provenance}\label{sec:runlog}
+Table~\ref{tab:runs} preserves the original filenames and self-reported labels in the workbook. Labels are transcribed for audit only. A dash means the field is empty.
+\begin{table}[htbp]\centering\small\renewcommand{\arraystretch}{1.14}
+\caption{Logged outputs by platform, file label and inclusion}\label{tab:runs}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllll@{}}\toprule
+Round & Platform & File & Label inside output & Used\\\midrule
+R1 & Claude & R1Claude\_run1.txt & LLM-Claude Sonnet 5.6 & Yes\\
+R1 & Claude & R1Claude\_run2.txt & LLM-Claude Sonnet 5.6 & Yes\\
+R1 & Claude & R1Claude\_run3.txt & LLM-Claude Sonnet 5.6 & Yes\\
+R1 & ChatGPT & R1ChatGPT\_run1.txt & LLM-GPT-6.2 Sol & Yes\\
+R1 & ChatGPT & R1ChatGPT\_run2.txt & LLM-GPT-6.2 & Yes\\
+R1 & ChatGPT & R1ChatGPT\_run3.txt & LLM-GPT-6.2 Sol & Yes\\
+R1 & Gemini & R1Gemini\_run1.txt & LLM-Gemini & Yes\\
+R1 & Gemini & R1Gemini\_run2.txt & LLM-Gemini & Yes\\
+R1 & Gemini & R1Gemini\_run3.txt & LLM-Gemini & Yes\\
+R1 & Mistral & R1Mistral\_run1.txt & LLM-GLM-5.3-Flash & Yes\\
+R1 & Mistral & R1Mistral\_run2.txt & LLM-GLM-5.3-Flash & Yes\\
+R1 & Mistral & R1Mistral\_run3.txt & LLM-GLM-5.3-Flash & Yes\\
+R1 & DeepSeek & R1Deepseek\_run1.txt & LLM-Claude Sonnet 4.5 & Yes\\
+R1 & DeepSeek & R1Deepseek\_run2.txt & LLM-Claude Sonnet 4.6 & Yes\\
+R1 & DeepSeek & R1DeepSeek\_run3.txt & LLM-Claude Sonnet 4.5 & Yes\\
+R1 & Qwen & R1Qwen\_run1.txt & LLM-Qwen & No\\
+R1 & Qwen & R1Qwen\_run2.txt & LLM-Qwen3.7 & No\\
+R1 & Qwen & R1Qwen\_run3.txt & LLM-Qwen & No\\
+\midrule
+R2 & ChatGPT & R2ChatGPT.txt & --- & Yes\\
+R2 & Claude & R2Claude.txt & --- & Yes\\
+R2 & DeepSeek & R2Deepseek.txt & --- & Yes\\
+R2 & Gemini & R2Gemini.txt & --- & Yes\\
+R2 & Mistral & R2Mistral.txt & --- & Yes\\
+\bottomrule\end{tabular*}\end{table}
+
+The workbook flags the third ChatGPT file as possibly ending mid-table. Both available copies end with a confidence note and research-use statement. The supplied counts retain the run. Claude noted simultaneous presentation. Qwen could not inspect the images. Round~2 Mistral access was limited to three dialog images and the text layer elsewhere.
+
+\noindent\textbf{Limits of the record.} The materials do not establish the interface versions, modes and dates for all runs, the date of the original threshold note or which archived copy of the third ChatGPT output was used. The recorded totals retain that run. The available records do not independently confirm the researcher's checks of grouping and snapshots or the applicable institutional and provider arrangements.
+
+\clearpage
+\section{Model profiles and themes}
+Figure~\ref{fig:profiles} reports counts by platform. For greyscale reading, Table~\ref{tab:profiles} gives the exact values. Figure~\ref{fig:themes} uses the workbook theme assignments. For input clarity, the mean of the four issue medians is 1.25. The original report displayed this value as 1.2.
+\begin{figure}[htbp]\centering
+\includegraphics[width=.89\linewidth]{fig4.pdf}
+\caption[Platform profiles]{Platform profiles redrawn from the workbook. Left stacks run from confirmation through unsure to rejection. The right stacks show severities 1, 2 and 3 from bottom to top.}\label{fig:profiles}
+\end{figure}
+\begin{table}[htbp]\centering\tighttable
+\caption{Decision totals and numbers at each severity by platform}\label{tab:profiles}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}\toprule
+Platform & Confirm & Reject & Unsure & 1 & 2 & 3 & 4\\\midrule
+ChatGPT & 11 & 9 & 1 & 4 & 7 & 0 & 0\\
+Claude & 16 & 4 & 1 & 6 & 8 & 2 & 0\\
+DeepSeek & 19 & 2 & 0 & 8 & 11 & 0 & 0\\
+Gemini & 19 & 2 & 0 & 12 & 7 & 0 & 0\\
+Mistral & 16 & 2 & 3 & 13 & 3 & 0 & 0\\
+\bottomrule\end{tabular*}\end{table}
+\begin{figure}[htbp]\centering
+\includegraphics[width=.89\linewidth]{fig6.pdf}
+\caption[Distribution of consensus issues by theme]{Consensus issues by theme from the workbook. Bar length gives issue count. Annotations summarise issue medians, without weighting by confirmations.}\label{fig:themes}
+\end{figure}
+\clearpage
+\section{Support and priority}
+Figure~\ref{fig:rounds} groups issues at their exact support counts. Figure~\ref{fig:priority} restricts the comparison to issues meeting the majority rule. Grouped identifiers replace overlapping points in the source plots.
+\begin{figure}[htbp]\centering
+\includegraphics[width=.89\linewidth]{fig5.pdf}
+\caption[Initial support and second-round confirmation]{Round~1 reporting models against Round~2 confirmations. IDs in the same cell share both counts.}\label{fig:rounds}
+\end{figure}
+\begin{figure}[htbp]\centering
+\includegraphics[width=.89\linewidth]{fig7.pdf}
+\caption[Priority matrix for the consensus set]{Support and median severity for the 17 consensus issues. Each issue appears once. No combined score is assumed.}\label{fig:priority}
+\end{figure}
+
+\chapter{Review prompts}\label{app:prompts}
+The prompts below are transcribed from the panel report with changes to line wrapping and heading emphasis only. Terms such as \emph{reviewer} describe the assigned model role. The initial candidate statements are retained even where subsequently rejected.
+\section{Round 1}
+\begingroup\small\raggedright\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\input{appendices/prompt1}
+\endgroup
+\clearpage
+\section{Round 2}
+\begingroup\small\raggedright\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\input{appendices/prompt2}
+\endgroup

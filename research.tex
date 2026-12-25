@@ -1,0 +1,252 @@
+\documentclass[a4paper,twoside]{bth}
+
+% BTH THESIS TEMPLATE
+%--------------------
+% Please change the data below appropriately to fit your thesis.
+% The data will be used to generate text in various places on the
+% thesis front and inner pages.
+%--------------------
+
+% DEGREE NAME. The degree name you are submitting your thesis for.
+% This must be one of the following:
+% Bachelor programmes:
+%    Bachelor of Science in Computer Science
+%    Bachelor of Science in Digital Game Development
+%    Bachelor of Science in Software Engineering
+% Master programmes:
+%    Master of Science in Computer Science
+%    Master of Science in Software Engineering
+%    Master of Science in Telecommunication Systems
+% Civilingenjör programmes:
+%    Master of Science in Engineering: Computer Security
+%    Master of Science in Engineering: Game and Software Engineering
+%    Master of Science in Engineering: Marine Engineering
+%    Master of Science in Industrial Management and Engineering
+%    Master of Science in Mechanical Engineering
+\newcommand{\thesisDegree}{Master of Science in Software Engineering}
+
+% DATE. The month year when your final report was submitted.
+\newcommand{\thesisMonth}{Research copy}
+\newcommand{\thesisYear}{}
+
+% FACULTY.
+% Must be either Computing or Engineering.
+\newcommand{\faculty}{Computing}
+
+% COURSE TIME. Course time in weeks.
+% For a 15 credits course this should be 10 and
+% for a 30 credits course, this should be 20 weeks.
+% Note that the week figure is the same whether you work alone or in a pair.
+\newcommand{\thesisWeeks}{20}
+
+% TITLE.
+\newcommand{\thesisTitle}{Evaluating Architectural Tactics for\texorpdfstring{\\}{ }AI-Enabled Mobile E-Waste\texorpdfstring{\\}{ }Decision Support}
+
+% SUBTITLE.
+% If you dont have a subtitle, please delete the text in the last parenthesis.
+\newcommand{\thesisSubtitle}{A Scenario-Based Investigation of Quality Trade-Offs}
+
+% AUTHORS.
+% Please replace with your first name(s) and last name(s). There can be several of each.
+\newcommand{\authorFirst}{Ra\'{u}l Parada Medina}
+\newcommand{\authorFirstMail}{}
+% If there is no second author, please delete the texts in the last parentheses.
+\newcommand{\authorSecond}{}
+\newcommand{\authorSecondMail}{}
+
+% SUPERVISOR.
+% Please replace with title, first and last names of your academic supervisor.
+\newcommand{\super}{}
+% Please replace with the name of the department of your academic supervisor, e.g.,
+% Computer Science, Mechanical Engineering, etc.
+\newcommand{\superAffiliation}{}
+
+
+% PACKAGES AND COMMANDS START
+%----------------------------
+% please do not delete or change anything before the END of this section
+\usepackage{amsmath}
+% \usepackage{mathenv} % Unused legacy dependency removed.
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{textcomp}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{pifont}
+\usepackage{changepage}
+\usepackage{listings}
+\usepackage{url}
+\usepackage{xspace}
+\usepackage{xtab}
+%\usepackage[sort&compress]{natbib} % Don't use natbib, since it interferes with the style.
+\usepackage{cmap}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{pdfpages}
+\graphicspath{{figures/}{../diagrams/}{../results/plots/}}
+\usepackage[color=blue!10,textsize=footnotesize,textwidth=25mm]{todonotes}
+\DeclareGraphicsExtensions{.pdf}
+
+\newtheorem{lem}{\textsc{Lemma}}[chapter]
+\newtheorem{thm}{\textsc{Theorem}}[chapter]
+\newtheorem{prop}{\textsc{Proposition}}[chapter]
+\newtheorem{post}{Postulate}[chapter]
+\newtheorem{corr}{\textsc{Corollary}}[chapter]
+\newtheorem{defs}{\textsc{Definition}}[chapter]
+\newtheorem{cons}{\textsc{Constraint}}[chapter]
+\newtheorem{ex}{\textbf{Example}}[chapter]
+\newtheorem{qu}{\textbf{Question}}[chapter]
+% -------------------------
+% PACKAGES AND COMMANDS END
+
+
+
+% Standalone clean research copy. Administrative material is omitted.
+\newif\ifshowopp
+\showoppfalse
+
+\usepackage{xcolor,booktabs,tabularx,array,ragged2e}
+\usepackage[hidelinks,unicode,hypertexnames=false,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={\thesisTitle},pdfauthor={\authorFirst}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcommand{\oppcolour}{\ifshowopp\color{blue}\fi}
+\newcommand{\oppmark}[1]{\ifshowopp\marginpar{\centering\footnotesize\color{blue}\textbf{[#1]}}\fi}
+\newcommand{\opp}[2]{\leavevmode\oppmark{#1}{\oppcolour #2}}
+\newcommand{\oppsec}[2]{\section[#2]{\texorpdfstring{{\oppcolour #2}}{#2}}\label{#1}}
+\newcommand{\oppcap}[3]{\caption[#2]{{\oppcolour #3}}\label{#1}}
+\newcommand{\field}[1]{\texttt{#1}}
+\newcommand{\tighttable}{\small\renewcommand{\arraystretch}{1.2}}
+\newcommand{\strikepiece}[1]{\leavevmode\begingroup\sbox0{#1}\rlap{\raisebox{.32ex}{\rule{\wd0}{.55pt}}}\usebox0\endgroup}
+\newcommand{\deleted}[1]{\ifshowopp{\color{blue}\strikepiece{#1}}\fi}
+\input{chapters/panel-macros}
+% DOCUMENT BEGINS HERE
+\begin{document}
+
+\pagestyle{plain}
+\pagenumbering{roman}
+
+% THESIS FRONT PAGE (please do not change)
+% ----------------------------------------
+{\pagestyle{empty}
+\changepage{3cm}{1cm}{-0.5cm}{-0.5cm}{}{-1.5cm}{}{}{}
+\noindent
+\begin{tabular}{@{}p{0.75\textwidth}@{}p{0.25\textwidth}@{}}
+\thesisDegree & \hfill\raisebox{-.70\height}[0pt][0pt]{\bthcsnotextlogo{3cm}} \\
+\thesisMonth \ \thesisYear & \\
+\end{tabular}
+
+%\begin{center}
+\center
+
+\vspace {7.5cm}
+
+{\Huge\textbf{\thesisTitle}\par}
+
+\vspace {0.5cm}
+
+{\Large\textbf{\thesisSubtitle}}
+
+\vspace {2cm}
+
+{\Large\textbf{\authorFirst}}
+
+\vspace*{\fill}
+
+\noindent\makebox[\linewidth]{\rule{\textwidth}{1pt}} 
+Faculty of \faculty, Blekinge Institute of Technology, 371 79 Karlskrona, Sweden
+%\end{center}
+
+\clearpage
+} % Back to \pagestyle{plain}
+% ----------------------------------------
+
+
+% THESIS INNER PAGE (please do not change)
+% ----------------------------------------
+{\pagestyle{empty}
+\changepage{3cm}{1cm}{-0.5cm}{-0.5cm}{}{-1.5cm}{}{}{}
+
+{\small
+\noindent
+This research copy accompanies the Second Circuit replication materials.
+It presents work by \authorFirst\ for the \thesisDegree\ at Blekinge
+Institute of Technology. The research concerns design alternatives for a
+fictional decision-support system.
+
+\medskip
+\noindent
+This edition omits submission details and personal contact information.
+The reproduced instruments have the researcher's email address removed.
+The review uses synthetic model judgements. No completed human review is
+reported. The limitations of the study records are discussed in Appendix~\ref{app:records}.
+}
+
+\vspace*{\fill}
+
+\noindent
+\begin{tabular}{@{}p{0.5\textwidth} l c l}
+Faculty of \faculty              & Internet & : & www.bth.se \\
+Blekinge Institute of Technology & Phone    & : & +46 455 38 50 00 \\
+SE--371 79 Karlskrona, Sweden    & Fax      & : & +46 455 38 50 57 \\
+\end{tabular}
+\clearpage
+} % Back to \pagestyle{plain}
+% ----------------------------------------
+
+\setcounter{page}{1}
+
+%%%%%%%%%%%%%%%%%%%%%%%%
+% YOUR TEXTS START HERE
+%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\abstract
+\noindent
+\textbf{Background.} Mobile e-waste decision support combines uncertain device identification, user reports and environmental evidence that may change independently. A summary can retain a recommendation after the facts that justified it have changed.
+
+\noindent\textbf{Objectives.} \opp{O-05}{This study investigates how to preserve consistency and explanation traceability when inputs or rules change, and what this requires of components and their interfaces. It also examines photograph transmission and dependency failure.}
+
+\noindent\textbf{Methods.} \opp{O-01}{A design-level comparison traces the same changes through independent derivation and a shared, versioned decision record.} \PanelAbstractMethod
+
+\noindent\textbf{Results.} \opp{O-07}{Independent derivation leaves each view responsible for applying the same rule revision. A shared record places that decision in one service, but consumers must agree on field meanings and reject stale records.} \PanelAbstractResult
+
+\noindent\textbf{Conclusions.} \opp{O-03}{For views that must agree after a correction, the contract should identify the deciding condition, retain material unknowns and bind reasons to the current inputs and evidence. These are conditional design proposals.} \PanelAbstractLimit
+
+\vspace{1cm}
+\noindent\textbf{Keywords:} software architecture, decision support, modifiability, explanation traceability, uncertainty, synthetic review.
+\cleardoublepage
+\tableofcontents
+\listoffigures
+\listoftables
+\cleardoublepage
+\pagestyle{headings}
+\pagenumbering{arabic}
+\input{chapters/introduction}
+\input{chapters/background}
+\input{chapters/method}
+\input{chapters/architecture}
+\input{chapters/results}
+\input{chapters/discussion}
+\input{chapters/conclusion}
+\bibliographystyle{plain}
+\bibliography{referencesPP}
+\appendix
+\input{appendices/panel}
+\input{appendices/instruments}
+
+\cleardoublepage
+\thispagestyle{empty}
+\mbox{}\clearpage\thispagestyle{empty}
+\changepage{3cm}{1cm}{-0.5cm}{-0.5cm}{}{-1.5cm}{}{}{}
+\vspace*{\fill}
+\center
+
+{\bthcsnotextlogo{3cm}}
+\\
+\noindent\makebox[\linewidth]{\rule{\textwidth}{1pt}} 
+Faculty of \faculty, Blekinge Institute of Technology, 371 79 Karlskrona, Sweden
+% -------------------
+
+\end{document}

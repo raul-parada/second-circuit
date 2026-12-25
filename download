@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.csv -text
+*.pdf binary
+*.png binary
+*.xlsx binary
+*.svg text eol=lf
+*.drawio text eol=lf

@@ -1,0 +1,22 @@
+issue,snapshot,candidate,round1_models,round1_runs,theme,confirm,reject,unsure,median_severity,status,without_mistral
+I01,A02,"Unavailable device types (laptop, tablet, other) keep empty radio circles, so they look selectable although labelled 'Not included in this study'.",3,5,Input clarity,4,0,1,1,Consensus,Consensus
+I02,A03,"The question 'Any reported safety concern?' gives no examples of what counts as a concern, although the answer controls the outcome.",1,2,Input clarity,5,0,0,2,Consensus,Consensus
+I03,A03,"'Nothing is selected for you' appears above a pre-filled 'Main issue: Short battery life', which looks contradictory.",2,4,Input clarity,3,2,0,1,Consensus,No consensus
+I04,A03,"The unanswered form is not marked on screen as an example/empty state, and no completed-form state is shown.",2,2,Input clarity,3,2,0,1,Consensus,No consensus
+I05,A04,"The order and tags (Repair 'Assess first' ... Recycle 'Fallback') can be read as a ranking, and the screen does not explain the basis of the order.",4,8,Implied certainty,5,0,0,2,Consensus,Consensus
+I06,A04,"The meaning of 'Reuse' shifts: A04 describes keeping the phone for a lighter task, A09 mentions removing accounts and personal data before reuse.",1,1,Other,2,2,1,1,No consensus,No consensus
+I07,A04,The 'Edit condition' control appears with a checkbox-style glyph (possible misreading by one reviewer; verify).,1,1,Other,1,3,1,1,Rejected (majority),Rejected (majority)
+I08,A05,A tick beside 'No safety flags were reported' can read as a passed safety check; 'flags' is also different from 'concern' used elsewhere.,2,6,Uncertainty and limits,5,0,0,2,Consensus,Consensus
+I09,A05,The A05 header card omits the safety input (and identification) that A06 lists among current answers.,1,2,Uncertainty and limits,4,1,0,1,Consensus,Consensus
+I10,A06,The screens behind the dialogs differ from the outcome screens: A05 shows 'Understand the environmental context' but behind A06 the button is 'Review summary'; B01 is headed 'Insufficient information' but behind B02 it reads 'Not enough information'.,2,4,Cross-screen consistency,5,0,0,2,Consensus,Consensus
+I11,A06,"All three decision-details dialogs (A06, B02, C02) show 'Prototype rule R-01 v0.1' for three different outcomes; the label is not explained and does not show which condition produced the outcome.",4,8,Cross-screen consistency,5,0,0,1,Consensus,Consensus
+I12,A09,"The summary drops most of the remaining unknowns listed in A06 (diagnosis, cost, parts, environmental benefit) and keeps only the safety caveat.",2,5,Uncertainty and limits,5,0,0,2,Consensus,Consensus
+I13,A09,Summary buttons are crowded and 'Edit condition' uses a different (loop-arrow) icon from A04.,1,1,Cross-screen consistency,3,1,1,1,Consensus,Consensus
+I14,B01,"In 'Known and unknown facts', every item (including 'Safety: Not sure') has the same hollow circle/checkbox marker, so the unknown does not stand out and the markers look like form controls.",4,11,Uncertainty and limits,5,0,0,2,Consensus,Consensus
+I15,B01,The B01 footer text differs from the footer on other screens.,1,1,Cross-screen consistency,4,1,0,1,Consensus,Consensus
+I16,B01/C01,"'Edit condition' is the primary button on B01 and C01, which may suggest changing a valid answer ('Not sure' or a reported concern) to get a recommendation.",2,6,Action and recovery,5,0,0,2,Consensus,Consensus
+I17,B01/C01,The next step after 'Not sure' or a reported concern ('seek guidance from a qualified service') appears only as small 'Limitation' text; there is no clear what-to-do-next block or way to resolve the uncertainty.,2,4,Action and recovery,5,0,0,2,Consensus,Consensus
+I18,B02/C02,Progress counters in the B and C dialogs (05/06) differ from the main journey counters (01/08 to 08/08).,1,1,Other,1,3,1,1,Rejected (majority),Rejected (majority)
+I19,C01-C03,"The heading 'Safety concern reported' and the phrase 'No pathway recommended' can be read as a finding about the device or as a final verdict, instead of 'you reported a concern, so none is recommended'.",1,2,Other,2,3,0,1.5,Rejected (majority),No consensus
+I20,C01/C03,"C01 and C03 do not show a 'Remaining unknowns' callout for the unverified power status, while C02 does.",1,1,Uncertainty and limits,4,1,0,1.5,Consensus,Consensus
+I21,C03,"C03 states 'Morrow Repair Desk is fictional. No service has been booked', although Case C shows no service and recommends no pathway.",4,9,Cross-screen consistency,5,0,0,1,Consensus,Consensus

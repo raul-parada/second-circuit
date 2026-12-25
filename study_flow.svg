@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="150mm" height="71.1mm" viewBox="0 0 1000 474" version="1.1">
+  <title>Two-round synthetic review</title>
+  <rect x="0" y="0" width="1000.0" height="474.0" fill="#FFFFFF" />
+  <g id="step-1">
+    <ellipse cx="31.0" cy="42.0" rx="21.0" ry="21.0" fill="#343434" stroke="none" stroke-width="1.6" />
+    <text x="31.0" y="49.634" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">1</text>
+  </g>
+  <g id="title-1">
+    <text x="70.0" y="49.634" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="bold" fill="#191919">Materials</text>
+  </g>
+  <g id="detail-1">
+    <text x="260.0" y="49.634" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="normal" fill="#191919">14 snapshots of mockup v3, guide 1.0 and worksheet 1.1.</text>
+  </g>
+  <g id="step-2">
+    <ellipse cx="31.0" cy="120.0" rx="21.0" ry="21.0" fill="#343434" stroke="none" stroke-width="1.6" />
+    <text x="31.0" y="127.634" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">2</text>
+  </g>
+  <g id="title-2">
+    <text x="70.0" y="127.634" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="bold" fill="#191919">Round 1</text>
+  </g>
+  <g id="detail-2">
+    <text x="260.0" y="127.634" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="normal" fill="#191919">6 models × 3 runs in separate chats = 18 outputs.</text>
+  </g>
+  <g id="separator-1">
+    <polyline points="70.0000,81.0000 995.0000,81.0000" fill="none" stroke="#A6A6A6" stroke-width="1.0" />
+  </g>
+  <g id="flow-1">
+    <polyline points="31.0000,63.0000 31.0000,99.0000" fill="none" stroke="#565656" stroke-width="3.0" />
+  </g>
+  <g id="step-3">
+    <ellipse cx="31.0" cy="198.0" rx="21.0" ry="21.0" fill="#343434" stroke="none" stroke-width="1.6" />
+    <text x="31.0" y="205.634" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">3</text>
+  </g>
+  <g id="title-3">
+    <text x="70.0" y="205.634" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="bold" fill="#191919">Image access</text>
+  </g>
+  <g id="detail-3">
+    <text x="260.0" y="192.654" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="normal" fill="#191919">Qwen could not see the snapshots. The researcher excluded its 3</text>
+    <text x="260.0" y="218.614" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="normal" fill="#191919">runs and retained 15 outputs.</text>
+  </g>
+  <g id="separator-2">
+    <polyline points="70.0000,159.0000 995.0000,159.0000" fill="none" stroke="#A6A6A6" stroke-width="1.0" />
+  </g>
+  <g id="flow-2">
+    <polyline points="31.0000,141.0000 31.0000,177.0000" fill="none" stroke="#565656" stroke-width="3.0" />
+  </g>
+  <g id="step-4">
+    <ellipse cx="31.0" cy="276.0" rx="21.0" ry="21.0" fill="#343434" stroke="none" stroke-width="1.6" />
+    <text x="31.0" y="283.634" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">4</text>
+  </g>
+  <g id="title-4">
+    <text x="70.0" y="283.634" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="bold" fill="#191919">Consolidation</text>
+  </g>
+  <g id="detail-4">
+    <text x="260.0" y="270.654" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="normal" fill="#191919">With LLM assistance, one researcher grouped the findings by screen</text>
+    <text x="260.0" y="296.614" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="normal" fill="#191919">and meaning into 21 candidate issues.</text>
+  </g>
+  <g id="separator-3">
+    <polyline points="70.0000,237.0000 995.0000,237.0000" fill="none" stroke="#A6A6A6" stroke-width="1.0" />
+  </g>
+  <g id="flow-3">
+    <polyline points="31.0000,219.0000 31.0000,255.0000" fill="none" stroke="#565656" stroke-width="3.0" />
+  </g>
+  <g id="step-5">
+    <ellipse cx="31.0" cy="354.0" rx="21.0" ry="21.0" fill="#343434" stroke="none" stroke-width="1.6" />
+    <text x="31.0" y="361.634" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">5</text>
+  </g>
+  <g id="title-5">
+    <text x="70.0" y="361.634" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="bold" fill="#191919">Round 2</text>
+  </g>
+  <g id="detail-5">
+    <text x="260.0" y="348.654" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="normal" fill="#191919">5 models each assessed all 21 issues. They rated severity from 1 to 4</text>
+    <text x="260.0" y="374.614" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="normal" fill="#191919">for issues they confirmed.</text>
+  </g>
+  <g id="separator-4">
+    <polyline points="70.0000,315.0000 995.0000,315.0000" fill="none" stroke="#A6A6A6" stroke-width="1.0" />
+  </g>
+  <g id="flow-4">
+    <polyline points="31.0000,297.0000 31.0000,333.0000" fill="none" stroke="#565656" stroke-width="3.0" />
+  </g>
+  <g id="step-6">
+    <ellipse cx="31.0" cy="432.0" rx="21.0" ry="21.0" fill="#343434" stroke="none" stroke-width="1.6" />
+    <text x="31.0" y="439.634" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">6</text>
+  </g>
+  <g id="title-6">
+    <text x="70.0" y="439.634" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="bold" fill="#191919">Consensus</text>
+  </g>
+  <g id="detail-6">
+    <text x="260.0" y="426.654" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="normal" fill="#191919">After Round 1 the threshold changed from 4 of 6 to 3 of 5</text>
+    <text x="260.0" y="452.614" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="normal" fill="#191919">confirmations. 17 issues met it.</text>
+  </g>
+  <g id="separator-5">
+    <polyline points="70.0000,393.0000 995.0000,393.0000" fill="none" stroke="#A6A6A6" stroke-width="1.0" />
+  </g>
+  <g id="flow-5">
+    <polyline points="31.0000,375.0000 31.0000,411.0000" fill="none" stroke="#565656" stroke-width="3.0" />
+  </g>
+</svg>

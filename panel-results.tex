@@ -1,0 +1,48 @@
+\section{Synthetic review of Second Circuit}\label{sec:panelresults}
+\subsection{Support and decisions}
+The 15 retained runs yielded 21 consolidated issues. Four of five models initially reported each of I14 (11 runs), I21 (nine), I05 and I11 (eight each). I02 came from one model in two runs and subsequently received five confirmations. Table~\ref{tab:issues} retains the distinction between initial reporting and later confirmation.
+
+\input{chapters/issue-table}
+Seventeen candidates reached consensus. All five models confirmed ten issues (I02, I05, I08, I10, I11, I12, I14, I16, I17 and I21). Four models confirmed each of I01, I09, I15 and I20. Three models confirmed each of I03, I04 and I13. Figure~\ref{fig:confirm} groups the votes by support. The median severity of consensus issues ranged from 1 to 2. None met the disputed-severity criterion. Only Claude assigned a severity of 3, to I02 and I17. No model used 4.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.94\linewidth]{fig3.pdf}
+\caption[Confirmations by issue]{Number of confirming platforms per issue. The threshold is three confirmations. Rejection depends on the number of rejections. Redrawn from the workbook to distinguish all outcomes in greyscale.}\label{fig:confirm}
+\end{figure}
+
+I06 divided the panel, with two confirmations, two rejections and one unsure decision. A04 describes continued use for a lighter task, while A09 mentions removing personal data before reuse. These statements can coexist. The intended recipient could be specified. I07, I18 and I19 were rejected by a majority. In the guide, the A04 icon shows a pencil and a square. Both B02 and C02 display 05/08. C01 explicitly attributes the concern to the user. These visual qualifications are editorial checks of the guide. They do not change the recorded votes or establish how a person would read a heading.
+
+\subsection{Agreement and sensitivity}
+Figure~\ref{fig:heat} connects each decision to its severity. The full matrix and additional suggestions appear in Appendix~\ref{app:records}. Krippendorff's nominal $\alpha$ was 0.20 for decisions and 0.24 without Mistral. Ordinal $\alpha$ for severity among confirmers was 0.42. Agreement on confirmation versus all other decisions ranged from 0.62 for ChatGPT with DeepSeek or Gemini to 0.90 for DeepSeek with Gemini. These pairwise proportions use a different classification and have no correction for chance.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.97\linewidth]{fig2.pdf}
+\caption[Round 2 decisions and severity]{Decision heatmap redrawn from the workbook. A digit denotes confirmation and its severity. Darker unnumbered cells denote rejection and pale ones uncertainty. Table~\ref{tab:matrix} provides the letter-coded equivalent.}\label{fig:heat}
+\end{figure}
+
+DeepSeek and Gemini each confirmed 19 candidates, Claude and Mistral 16 each, and ChatGPT 11. ChatGPT rejected nine and was unsure once. Confirmation totals obscure differences in severity. Although DeepSeek and Gemini each confirmed 19, they assigned severity 2 to 11 and seven issues respectively (Figure~\ref{fig:profiles}).
+
+Excluding Mistral reduces support for I03 and I04 to two out of four. I19 changes from majority rejection to no consensus. All other statuses remain unchanged. The ten originally unanimous issues retain consensus, but the result for the two A03 observations depends on a platform with limited image access.
+
+The number of reporting models in Round~1 and the number of confirmations in Round~2 were positively associated across the 21 candidates (Spearman $\rho=0.65$, $p=0.001$, rounded). Figure~\ref{fig:rounds} preserves the tied counts. Seven further suggestions, N01--N07, received no full-panel vote and do not enter these totals.
+
+\subsection{Implications for the information contract}
+The five themes in Figure~\ref{fig:themes} cover uncertainty and limits (five), cross-screen consistency (five), input clarity (four), action and recovery (two), and implied certainty from ordering (one). No consensus issue identified a direct contradiction between a pathway outcome and the reason given for it. The issues concern how much of that reason and its limits a reader can recover. Table~\ref{tab:implications} distinguishes a candidate software requirement from an alternative explanation at the screen level.
+
+\begin{table}[htbp]\centering\tighttable
+\caption{From candidate issues to checks on the design}\label{tab:implications}
+\begin{tabularx}{\linewidth}{@{}L{.22\linewidth}YY@{}}\toprule
+Issues & Check on the contract & Possible presentation change\\\midrule
+I02, I08, I14 & Preserve whether a concern was reported, uncertain or unanswered. Keep verification separate. & Clarify the question, avoid a pass symbol and label uncertainty in words.\\
+I05 & Supply an ordering basis if options have been ordered. & Explain the sequence without implying an environmental ranking.\\
+I09, I12, I20 & Require material unknowns in the summary projection. & Retain a short list of outstanding facts.\\
+I10, I11 & Resolve the same decision and branch behind every dialog. & Align backgrounds and explain the branch in plain language.\\
+I16, I17 & Distinguish guidance from correction of an input. & Give guidance prominence. Keep editing available for correction.\\
+I21 & Render service details only for the applicable case. & Use a neutral close where no service was selected.\\\bottomrule
+\end{tabularx}\end{table}
+
+For I11 the common rule identifier is compatible with three different branches. The dialogs already explain the conditions in prose. The proposed branch reference makes the association auditable. For I12 the summary omits the explicit list of diagnosis, cost, parts and environmental benefit found in A06. For I20 the power answer is still visible on C01 and C03, although only C02 calls it out as an unknown. These cases distinguish loss of information from a change of emphasis.
+
+I14 concerns a common marker shape. The safety marker is grey while the others are green. Its distinction depends on colour and text. I17 concerns prominence since guidance is already present in a limitation box. I01, I03, I04, I13 and I15 can first be examined as issues of labelling, control appearance or layout. The snapshots cannot determine whether any apparent omission originates in the decision model, the information contract or the screen design.
+
+Figure~\ref{fig:priority} separates confirmation from severity. Eight unanimous issues have median 2. I11 and I21 have median 1 despite unanimous support. A first check could pair I12 with I14 to test whether a summary makes uncertainty visible. Pairing I16 with I17 could show whether a person can proceed without changing a valid answer. This is a proposed review order, not a third vote.

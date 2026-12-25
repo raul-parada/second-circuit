@@ -1,0 +1,159 @@
+\chapter{Architecture and Research Artefacts}
+\label{ch:architecture}
+\section{System boundary and technical complexity}
+The reference design consists of a mobile interaction layer, a recognition adapter, a confirmation state machine, a pathway decision component, an environmental-evidence repository, and a disposal-location adapter. These are logical components, not a predetermined set of microservices.
+
+The components depend on information that can change at different rates. Recognition may return an uncertain category rather than an exact model. The user supplies condition information. Environmental records require independent versioning. A recommendation must remain traceable after either recognition or evidence changes.
+
+\section{Component responsibilities}
+\begin{description}
+\item[Recognition adapter.] Converts the chosen recogniser's output into a domain contract; it does not infer device condition from an unvalidated photo.
+\item[Confirmation controller.] Records user corrections, unknown values, and consent state before downstream decisions.
+\item[Pathway engine.] Applies explicit eligibility and ranking rules, reports insufficient evidence, and keeps policy separate from recognition.
+\item[Environmental repository.] Stores source identifiers, scope, baseline assumptions, validity dates, units, uncertainty, and version.
+\item[Explanation assembler.] Constructs a structured trace from confirmed facts, rule execution, and environmental evidence; the user interface renders this trace.
+\item[Location adapter.] Retrieves or represents disposal-point information, including freshness and permission failures, without making location access mandatory for pathway comparison.
+\end{description}
+
+\clearpage\section{Proposed interface contracts}
+\begin{verbatim}
+RecognitionResult {
+  requestId, category, candidateModel?, confidence?,
+  confidenceMeaning, modelVersion, status
+}
+ConfirmedDevice {
+  category, model?, condition, conditionSource,
+  correctedFields, unknownFields
+}
+EnvironmentalEvidence {
+  sourceId, sourceVersion, unit, systemBoundary,
+  referenceScenario, serviceLifeAssumption,
+  displacementAssumption, uncertainty, validUntil
+}
+PathwayRecommendation {
+  eligibleOptions, rankedOptions?, ruleVersion,
+  reasons, evidenceRefs, missingInputs,
+  comparisonBaseline, limitations
+}
+\end{verbatim}
+A question mark after a field name indicates that the field is optional. A missing confidence value is not zero confidence. A score need not represent a calibrated probability. An unknown environmental value is not a zero-emission value. Ranking is optional when eligibility or evidence is insufficient. Schema validation must ensure that displayed comparisons refer to a consistent baseline and compatible units. Changing evidence versions may require recomputation rather than merely changing a source label.
+
+\section{Architectural decision records}
+Each architectural decision record (ADR) links a proposed choice to a reason for revisiting it. Table~\ref{tab:adrs} records the alternatives and the circumstances under which the choices should be reconsidered. All five decisions are proposals.
+\begin{table}[htbp]\centering\tighttable
+\caption{Proposed architectural decisions and reconsideration conditions}\label{tab:adrs}
+\begin{tabularx}{\linewidth}{@{}lL{.34\linewidth}Y@{}}\toprule
+ADR & Decision & Reconsider when\\\midrule
+01 & Local or remote identification & Consent, connectivity or device constraints change.\\
+02 & Independent derivation or a shared record & Rules change separately from display code.\\
+03 & Confirmation before a decision & Identification is ambiguous or a condition is unknown.\\
+04 & Structured reasons or view-specific text & An explanation must be reconstructed across views.\\
+05 & Qualify, suppress or defer an assessment & Evidence expires or a provider becomes unavailable.\\\bottomrule
+\end{tabularx}\end{table}
+
+\section{Prototype and implementation status}
+\label{sec:prototype}
+Second Circuit is an existing visual research artefact. It uses predefined demonstration screens: outcomes are not computed and state-changing behaviours are not implemented. Identification is simulated and always refers to the fictional Loop S1 smartphone. No real AI, image capture, uploads, connections to application programming interfaces (APIs), analytics or persistent storage are represented as implemented capabilities. These are declared boundaries of the supplied artefact, not conclusions from a software audit.
+
+The mockup presents a sequence of screens with qualitative environmental information and a fictional service listing. It contains no calculated carbon savings, validated device assessment or operational service referral. 
+
+Table~\ref{tab:artefacts} separates the evidence available for inspection from the behaviour specified for a future system.
+\begin{table}[htbp]\centering\tighttable
+\caption{Artefacts and their evidential limits}\label{tab:artefacts}
+\begin{tabularx}{\linewidth}{@{}L{.22\linewidth}YY@{}}\toprule
+Artefact & Available material & Evidential limit\\\midrule
+Overview & Predefined device, condition, outcome, detail and summary screens & Does not execute decisions or update shared state.\\
+Recognition & Fixed fictional identification and simulation screens & No model inference or accuracy evidence.\\
+Environmental context & Qualitative considerations and explicit limitations & No carbon calculation or environmental ranking.\\
+Service listing & Fictional Morrow Repair Desk & No lookup, booking or verified acceptance.\\
+Review materials & Guide, blank worksheet, synthetic review and vote matrix & No returned human reviews.\\
+Designs & Diagrams, rules and contracts & No runtime or maintenance observations.\\\bottomrule
+\end{tabularx}\end{table}
+\section{Selected snapshots and their research role}
+Figures~\ref{fig:main} and~\ref{fig:alternatives} reproduce vector crops of the supplied overview without rewriting interface text. The labels A03--C01 follow the evaluator guide. The unanswered form in Figure~\ref{fig:main} is an example of a state before completion. Figure~\ref{fig:alternatives} contrasts the two alternative outcomes and the environmental qualification in the main case. All displayed outcomes are predefined examples.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=.29\textwidth]{A03_condition.pdf}\hfill
+\includegraphics[width=.29\textwidth]{A05_outcome.pdf}\hfill
+\includegraphics[width=.29\textwidth]{A06_details.pdf}
+\caption[Condition, outcome and details in Case A]{A03, A05 and A06: condition inputs, conditional outcome and decision details. The detail view exposes a rule identifier and remaining unknowns, motivating a proposed information contract; matching screens do not prove centralised logic.}
+\label{fig:main}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=.29\textwidth]{B01_unknown.pdf}\hfill
+\includegraphics[width=.29\textwidth]{C01_concern.pdf}\hfill
+\includegraphics[width=.29\textwidth]{A07_environment.pdf}
+\caption[Alternative cases and environmental context]{B01, C01 and A07: valid uncertainty, a reported concern, and qualitative environmental context. These contrast communication states without establishing computed branching, verified safety or environmental benefit.}
+\label{fig:alternatives}
+\end{figure}
+
+\section{Proposed state and explanation invariants}
+\label{sec:invariants}
+The researcher rule panel specifies the order of checks in R-01 v0.1. A missing answer to either required question blocks comparison. Once both questions have been answered, a reported safety concern takes precedence over power. Otherwise, any ``Not sure'' answer yields insufficient information. If neither condition applies, Power No yields assessment needed. Power Yes with Safety None reported yields a conditional repair assessment. These are prototype specification rules, not validated repair or safety policy.
+
+
+\opp{O-06}{The proposed contract distinguishes an unanswered field from a declared uncertainty. Power accepts Yes, No, Not sure or Unanswered. Safety accepts None reported, Concern reported, Not sure or Unanswered. The identification method records manual or simulated selection. Each edit increments the input revision and invalidates the old decision. Restart clears the case. The latter operation must also prevent late replies from a previous case from matching a reused revision number.}
+
+\input{chapters/contract}
+Figure~\ref{fig:decision-invalidation} illustrates the proposed
+handling of an input correction under D1. An edit increments the
+input revision and invalidates the previous decision before a
+replacement is requested. Unanswered required inputs produce
+validation errors, whereas completed inputs permit rule
+evaluation. A replacement record is published only if it still
+corresponds to the current input revision. This sequence specifies
+intended behaviour for architectural review; it is not an
+execution trace from the existing prototype.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\textwidth]{correction.pdf}
+    \caption[Proposed D1 invalidation after a correction]{Proposed D1 sequence for input correction, decision
+    invalidation, and conditional publication of a replacement
+    decision record. The alternative branches distinguish
+    unanswered required inputs from completed inputs. Results
+    associated with obsolete input revisions must not replace
+    the current record. The behaviour is specified but not
+    implemented or empirically verified.}
+    \label{fig:decision-invalidation}
+\end{figure}
+
+The core review covers Case A (Yes/None reported), Case B (Yes/Not sure), and Case C (Not sure/Concern reported). Missing-answer validation and Power No lie outside the core review. They are considered analytically in Section~\ref{sec:traces}.
+
+\section{Architectural comparison grounded in the existing artefact}
+The principal matched comparison is D0, independent derivation of outcome, explanation and summary, versus D1, a shared versioned DecisionRecord consumed by all three views. Both use identical R-01 rules, inputs and screen wording. This comparison examines how the information contract divides responsibilities among components. The comparison makes no assumption about whether adding components helps.
+
+Figure~\ref{fig:architecture-alternatives} makes the two proposed
+architectural alternatives explicit. In D0, separate components
+derive the outcome, explanation, and summary from the same inputs
+and decision rules. In D1, a decision service produces a shared,
+versioned decision record consumed by all three views. The
+comparison examines where derivation and consistency
+responsibilities are allocated; it does not assume that either
+alternative is superior. The diagram shows logical responsibilities
+and information dependencies, not deployment boundaries.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\textwidth]{architecture.pdf}
+    \caption[Independent derivation and a shared record]{Proposed architectural alternatives: independent
+    derivation in D0 and a shared, versioned decision record in D1.
+    Both alternatives use the same confirmed inputs and decision
+    rules. The dashed callouts identify questions for evaluation,
+    not established findings. Neither alternative is claimed to
+    be implemented in the existing visual prototype.}
+    \label{fig:architecture-alternatives}
+\end{figure}
+
+
+\oppsec{sec:freshness}{Freshness, withdrawal and notification}
+\opp{O-06}{The sequence in Figure~\ref{fig:decision-invalidation} protects against input edits. An unedited case can still become stale. Consider a saved explanation that cites a source whose assumptions have since changed. A test of the input revision alone would pass. The decision therefore needs a case identifier, input revision, rule identifier and version, plus the identifiers, versions and expiry times of every source it actually used. The reference scenario and assumptions belong to that evidence version. A change in either creates a new version.}
+
+\opp{O-06}{The proposed publication check compares the result's dependencies with current values as one operation. An edit, rule replacement, expiry or withdrawal first invalidates affected records and any derived summaries. A late reply cannot restore them. On opening a saved view or returning from the background, the reader checks the same dependencies again. A notification can trigger refresh, but a missed notification must not make an unchecked record current. If the reader cannot verify freshness offline, the affected advice remains unavailable.}
+
+\opp{O-06}{A change to information used only for an environmental comparison withdraws that comparison. It need not revoke a separate condition assessment that never depended on it. If the evidence influenced eligibility or order, the affected recommendation and its reasons must be withheld together. D0 requires the same guard at every derivation and cache. D1 can decide validity once at the service boundary, provided each consumer also checks whether it is still displaying the current record.}
+
+\opp{O-06}{A proposed notice reads \emph{The information used for this assessment has changed. Review the current answers and check again.} If freshness cannot be checked, the notice should say so and offer a retry. The interface should retain the reported answers, remove the obsolete advice from all current views and distinguish any explicitly labelled history from the active case. Neither the notice nor the refresh behaviour is implemented in v3.}

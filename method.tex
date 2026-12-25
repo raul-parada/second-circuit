@@ -1,0 +1,43 @@
+\chapter{Research Method}\label{ch:method}
+\oppsec{sec:evidence}{Design-science strategy and evidence}
+Design science provides a structure for constructing and evaluating research artefacts~\cite{Hevner2004,Wieringa2014}. This study compares two designs to examine how they allocate responsibility for consistent decisions.
+
+\opp{O-01}{The analysis takes a design decision as a premise and follows its consequences. If a view stores a decision locally, changing the rule at the service cannot by itself refresh that view. This is a dependency claim. Whether an implementation ever shows an obsolete answer depends on its synchronisation and failure handling. A trace can expose the missing obligation without estimating a failure rate.}
+
+\opp{O-07}{Table~\ref{tab:evidence} defines the basis for answering each question. The catalogue supplies candidate mechanisms. The rule specification and alternative diagrams constrain the walkthrough. The synthetic review suggests places to inspect. Agreement about a screen cannot settle a choice between implementations that could produce the same screen.}
+\begin{table}[htbp]\centering\tighttable\oppcolour
+\oppcap{tab:evidence}{Questions, evidence and limits}{Evidence used for each question and what remains open}
+\begin{tabularx}{\linewidth}{@{}lYY@{}}\toprule
+& Basis for an answer & Limit or possible challenge\\\midrule
+RQ1 & Match a tactic to a constraint, then specify its adaptation in the contract. & An example outside the rules may expose a missing state.\\
+RQ2 & Trace the same change through both designs and inspect dependencies. & A shared rule library or an obsolete cache can narrow or reverse a predicted benefit.\\
+RQ3 & Link a preferred response to a mechanism, a cost and a boundary. & A different consistency requirement may change the choice.\\\bottomrule
+\end{tabularx}\end{table}
+
+\oppsec{sec:scenarios}{Scenario selection and quality attributes}
+\opp{O-04}{Scenarios were selected to exercise boundaries visible in the artefact or explicitly proposed in the reference design. A03 requests two answers, A06 explains an outcome, and A07 limits the environmental claim. The researcher's specification also requires invalidation after edits. These give concrete reasons to examine correction, rule change and unavailable evidence. Denied transmission and an unavailable remote service test assumptions of the proposed recognition adapter. Their frequency in practice is unknown.}
+
+\opp{O-05}{A change to a reason code tests which contracts and components must change (modifiability). Different views of one case must agree on its outcome (consistency) and identify the facts and branch that support it (traceability). Sending a photograph raises an exposure question. Depending on an outside service raises a question about the response while it is unavailable. The latter two are supplementary because the mockup neither transmits data nor executes requests. The selection does not imply that stakeholders ranked these attributes.}
+
+\begin{table}[htbp]\centering\tighttable\oppcolour
+\oppcap{tab:scenarios}{Scenario sources and inspection criteria}{Scenario sources, stimuli and criteria for the design walkthrough}
+\begin{tabularx}{\linewidth}{@{}lYY@{}}\toprule
+ID & Source and stimulus & What to inspect\\\midrule
+QS-P & A user declines to send a photograph from the mobile device. & Trace whether any adapter sends a photograph and what manual route remains.\\
+QS-R & The remote recogniser fails to respond during identification. & Identify the unavailable state and the fallback. No latency threshold is assumed.\\
+QS-M & A maintainer changes a reason, rule or environmental source for an existing case. & Locate changed producers, consumers, compatibility checks and tests.\\
+QS-E & A reviewer asks why a view offers or withholds a pathway after correction. & Reconstruct the revision, decisive condition, reasons and unknowns in every view.\\\bottomrule
+\end{tabularx}\end{table}
+
+\opp{O-04}{Table~\ref{tab:scenarios} defines the quality scenarios (QS) used in the analysis. Cases A--C exercise three outcomes. Two further checks follow the missing-answer and Power No branches on paper. A separate decision table expands the two declared fields. This covers the rule branches without exhausting interleavings, recovery paths or risks outside R-01. The scenario set has no independent assessment of realism or completeness.}
+
+\oppsec{sec:logic}{Alternative construction and comparison}
+\opp{O-01}{In D0 each view derives its result from the confirmed inputs and applicable rules. In D1 a service derives a record once for the views. The walkthrough holds inputs, rule priority, wording and recognition placement constant. First determine the required outcome from R-01. Then vary one input or dependency, follow the old and new values to each consumer, and identify the checks needed before publication and display. Finally consider a case where the apparent advantage disappears.}
+
+\opp{O-04}{The comparison uses three change traces (CT). CT1 changes a rule version or reason code (QS-M and QS-E). CT2 corrects the answer while an older result may still arrive (QS-E). CT3 withdraws or changes an evidence record (QS-M and QS-E). Each trace in Section~\ref{sec:traces} identifies a possible failure and a check that could expose it. For QS-P and QS-R, local and remote placement are varied separately with the downstream decision contract fixed. The comparison does not count edits or treat a request path as a timing measurement.}
+
+\oppsec{sec:independence}{Independence and scope of review}
+\opp{O-02}{Human expert reviews were requested but were not returned in time. No practitioner judgement, user observation or implementation measurement enters the results. The synthetic panel consisted of LLM chat assistants. Its task was to identify candidate problems in the snapshots. Its judgements cannot validate the architecture.}
+
+\opp{O-02}{A separate conversation can prevent direct exchange of drafts between assistants. It cannot remove shared training material, prompt effects or dependence between repeated runs of a model. Round~2 deliberately introduced feedback. The unit for a vote was therefore a platform, and the analysis reports disagreement, image access and sensitivity to exclusion. Without a human comparison it cannot establish accuracy or equivalence to practitioners.}
+\input{chapters/panel-method}

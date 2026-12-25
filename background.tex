@@ -1,0 +1,74 @@
+\chapter{Background and Related Work}
+\label{ch:background}
+
+\section{Architectural tactics and quality attributes}
+An architectural tactic is a design decision intended to influence a quality-attribute response~\cite{Bass2021}. It is not a complete architecture, a technology product, or a user-interface feature. Indykov et al.~\cite{Indykov2025} synthesised 206 primary sources into 11 quality attributes, 16 architectural tactics, and 85 potential quality trade-offs for ML-enabled systems. This thesis takes three tactics from their catalogue as candidates: componentisation (AT9), human-in-the-loop (AT4), and rule-based models (AT11).
+
+In this study, componentisation separates recognition output from pathway reasoning and environmental-evidence management. Human confirmation allows the user to confirm or correct the recognised device before a recommendation is produced. The proposed pathway component uses rules independently of any image classifier. Local versus remote inference and evidence caching are further design decisions that the catalogue does not list as tactics.
+
+\section{Scope and limits of the anchor study}
+Indykov et al.~\cite{Indykov2025} aggregate literature-based findings across systems. They report no measured effects for this application, and they do not claim that a tactic has the same consequences in every context. Their call for work on applicability in other domains and on verifying trade-offs motivates this thesis. The analysis must explain when a tactic's value changes or why it needs adapting. It can also reveal interactions missed by examining one tactic and one attribute at a time. Findings that only restate a known benefit are reported as corroboration.
+
+\section{Architecture evaluation methods}
+The Architecture Tradeoff Analysis Method (ATAM) uses quality-attribute scenarios to identify risks, sensitivity points and trade-offs in architectural decisions~\cite{Kazman2000}. \opp{O-01}{This study borrows scenario reasoning. It does not include stakeholder workshops or the independent practitioner assessment needed to examine assumptions about the alternatives. Section~\ref{sec:bth-precedents} describes related work at Blekinge Institute of Technology (BTH).}
+
+\section{Environmental evidence}
+Embodied emissions are not avoided emissions. A pathway comparison must state its reference scenario, extra service life, displacement assumption, transport and repair assumptions, and uncertainty. The environmental examples in this thesis are synthetic. They illustrate information contracts and are not measured savings or life-cycle assessments.
+
+For example, the Fairphone 5 life-cycle assessment distinguishes baseline use from longer service with battery replacement~\cite{Fairphone2024}. An evidence update can therefore change the applicability of a comparison even when the phone description stays the same. In Second Circuit, screen A07 gives qualitative context only.
+
+\section{Positioning of this study}
+Adwan et al. describe a mobile application for arranging e-waste collection and exchange~\cite{Bahrain2024}. Stefanek et al. describe a phone sending an image to a server for classification and retrieving recycling instructions~\cite{IACIS2025}. These examples motivate the service boundary and the photograph flow. Table~\ref{tab:position} identifies the sources for the architectural comparison.
+\begin{table}[htbp]\centering\tighttable
+\caption{Architectural and methodological precedents}\label{tab:position}
+\begin{tabularx}{\linewidth}{@{}L{.25\linewidth}YY@{}}\toprule
+Source & Contribution & Use here\\\midrule
+Indykov et al.~\cite{Indykov2025} & Catalogue of tactics and trade-offs & Select and adapt tactics for mobile decision support.\\
+Kazman et al.~\cite{Kazman2000} & Scenario-based evaluation & Trace two designs under the same change.\\
+Al-Daajeh~\cite{aldaajeh2009balancing} & Tactic interactions in embedded systems & Examine competing attributes.\\
+Wadhwani and Ahmad~\cite{wadhwani2008evaluating} & Prototyping in industry & Distinguish visual evidence from execution.\\\bottomrule
+\end{tabularx}\end{table}
+\subsection{Relationship to previous BTH research}
+\label{sec:bth-precedents}
+
+Previous master's research at BTH provides relevant precedents for investigating architectural
+decisions and for using software artefacts to examine software
+engineering questions. These precedents help place the study within software engineering. They cannot establish its originality or academic merit. The study still requires its own evaluation.
+
+Al-Daajeh~\cite{aldaajeh2009balancing} investigated relationships
+between dependability attributes and other quality attributes in
+embedded systems. The study examined architectural tactics through
+general and concrete quality-attribute scenarios and a structured
+assessment framework. In particular, it considered how applying a
+tactic intended to support one quality attribute can affect other
+attributes. This provides a close methodological precedent for
+the present investigation of tactic applicability and interacting
+quality consequences. The application contexts nevertheless differ:
+Al-Daajeh investigated embedded-system dependability, whereas the
+present study investigates mobile e-waste decision support.
+The earlier study informs the choice of method. Its findings may differ in this setting.
+
+Wadhwani and Ahmad~\cite{wadhwani2008evaluating} provide a
+complementary precedent through an industrial case study of
+evolutionary prototyping for mobile applications. Their study
+used application prototypes to investigate a software development
+approach, including requirements discovery and stakeholder
+involvement. Its relevance is the distinction between constructing
+an artefact and using that artefact to investigate an explicit
+software engineering problem. However, their study involved
+implemented prototypes and industrial development evidence.
+It therefore does not establish that a visual prototype alone
+can demonstrate architectural quality improvements.
+
+The present study follows this distinction between the application
+context, the supporting artefact, and the object of investigation.
+E-waste decision support supplies the domain constraints, while the
+Second Circuit interaction prototype makes candidate decision
+states, explanations, and uncertainty visible for review. The
+software engineering object of investigation is the architecture:
+component responsibilities, information contracts, state
+invalidation, explanation traceability, and the propagation of
+changes across dependent views.
+
+\opp{O-01}{The comparison holds the intended behaviour constant and varies which component derives the decision. An interface observation enters the architectural argument only if it identifies information or a state transition that a component must supply. A change to the screen alone might also resolve the issue.}
+\input{chapters/literature}

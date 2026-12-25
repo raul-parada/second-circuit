@@ -1,0 +1,341 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="150mm" height="157.2mm" viewBox="0 0 1000 1048" version="1.1">
+  <title>D1 input correction</title>
+  <rect x="0" y="0" width="1000.0" height="1048.0" fill="#FFFFFF" />
+  <g id="lifeline-0">
+    <polyline points="38.0000,67.0000 38.0000,981.0000" fill="none" stroke="#808080" stroke-width="1.2" stroke-dasharray="4.8 3.5999999999999996" />
+  </g>
+  <g id="lifeline-1">
+    <polyline points="202.0000,67.0000 202.0000,981.0000" fill="none" stroke="#808080" stroke-width="1.2" stroke-dasharray="4.8 3.5999999999999996" />
+  </g>
+  <g id="lifeline-2">
+    <polyline points="366.0000,67.0000 366.0000,981.0000" fill="none" stroke="#808080" stroke-width="1.2" stroke-dasharray="4.8 3.5999999999999996" />
+  </g>
+  <g id="lifeline-3">
+    <polyline points="544.0000,67.0000 544.0000,981.0000" fill="none" stroke="#808080" stroke-width="1.2" stroke-dasharray="4.8 3.5999999999999996" />
+  </g>
+  <g id="lifeline-4">
+    <polyline points="733.0000,67.0000 733.0000,981.0000" fill="none" stroke="#808080" stroke-width="1.2" stroke-dasharray="4.8 3.5999999999999996" />
+  </g>
+  <g id="lifeline-5">
+    <polyline points="920.0000,67.0000 920.0000,981.0000" fill="none" stroke="#808080" stroke-width="1.2" stroke-dasharray="4.8 3.5999999999999996" />
+  </g>
+  <g id="actor" />
+  <g id="top-head">
+    <ellipse cx="38.0" cy="12.0" rx="8.0" ry="8.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.5" />
+  </g>
+  <g id="top-body">
+    <polyline points="38.0000,20.0000 38.0000,37.0000" fill="none" stroke="#343434" stroke-width="1.5" />
+  </g>
+  <g id="top-arms">
+    <polyline points="25.0000,26.0000 51.0000,26.0000" fill="none" stroke="#343434" stroke-width="1.5" />
+  </g>
+  <g id="top-leg1">
+    <polyline points="38.0000,37.0000 27.0000,48.0000" fill="none" stroke="#343434" stroke-width="1.5" />
+  </g>
+  <g id="top-leg2">
+    <polyline points="38.0000,37.0000 49.0000,48.0000" fill="none" stroke="#343434" stroke-width="1.5" />
+  </g>
+  <g id="top-user">
+    <text x="38.0" y="63.899" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">User</text>
+  </g>
+  <g id="top-interaction">
+    <rect x="127.0" y="4.0" width="150.0" height="62.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.4" />
+    <text x="202.0" y="30.869" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">Interaction</text>
+    <text x="202.0" y="50.929" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">layer</text>
+  </g>
+  <g id="top-inputs">
+    <rect x="287.0" y="4.0" width="158.0" height="62.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.4" />
+    <text x="366.0" y="30.869" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">Confirmed-</text>
+    <text x="366.0" y="50.929" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">input state</text>
+  </g>
+  <g id="top-rules">
+    <rect x="469.0" y="4.0" width="150.0" height="62.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.4" />
+    <text x="544.0" y="30.869" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">Decision</text>
+    <text x="544.0" y="50.929" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">service</text>
+  </g>
+  <g id="top-store">
+    <rect x="651.0" y="4.0" width="164.0" height="62.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.4" />
+    <text x="733.0" y="30.869" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">Decision-record</text>
+    <text x="733.0" y="50.929" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">store</text>
+  </g>
+  <g id="top-views">
+    <rect x="841.5" y="4.0" width="157.0" height="62.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.4" />
+    <text x="920.0" y="20.839" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">Outcome /</text>
+    <text x="920.0" y="40.899" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">Explanation /</text>
+    <text x="920.0" y="60.959" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">Summary</text>
+  </g>
+  <g id="bottom-head">
+    <ellipse cx="38.0" cy="990.0" rx="8.0" ry="8.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.5" />
+  </g>
+  <g id="bottom-body">
+    <polyline points="38.0000,998.0000 38.0000,1015.0000" fill="none" stroke="#343434" stroke-width="1.5" />
+  </g>
+  <g id="bottom-arms">
+    <polyline points="25.0000,1004.0000 51.0000,1004.0000" fill="none" stroke="#343434" stroke-width="1.5" />
+  </g>
+  <g id="bottom-leg1">
+    <polyline points="38.0000,1015.0000 27.0000,1026.0000" fill="none" stroke="#343434" stroke-width="1.5" />
+  </g>
+  <g id="bottom-leg2">
+    <polyline points="38.0000,1015.0000 49.0000,1026.0000" fill="none" stroke="#343434" stroke-width="1.5" />
+  </g>
+  <g id="bottom-user">
+    <text x="38.0" y="1041.899" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">User</text>
+  </g>
+  <g id="bottom-interaction">
+    <rect x="127.0" y="982.0" width="150.0" height="62.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.4" />
+    <text x="202.0" y="1008.869" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">Interaction</text>
+    <text x="202.0" y="1028.929" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">layer</text>
+  </g>
+  <g id="bottom-inputs">
+    <rect x="287.0" y="982.0" width="158.0" height="62.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.4" />
+    <text x="366.0" y="1008.869" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">Confirmed-</text>
+    <text x="366.0" y="1028.929" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">input state</text>
+  </g>
+  <g id="bottom-rules">
+    <rect x="469.0" y="982.0" width="150.0" height="62.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.4" />
+    <text x="544.0" y="1008.869" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">Decision</text>
+    <text x="544.0" y="1028.929" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">service</text>
+  </g>
+  <g id="bottom-store">
+    <rect x="651.0" y="982.0" width="164.0" height="62.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.4" />
+    <text x="733.0" y="1008.869" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">Decision-record</text>
+    <text x="733.0" y="1028.929" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">store</text>
+  </g>
+  <g id="bottom-views">
+    <rect x="841.5" y="982.0" width="157.0" height="62.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.4" />
+    <text x="920.0" y="998.839" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">Outcome /</text>
+    <text x="920.0" y="1018.899" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">Explanation /</text>
+    <text x="920.0" y="1038.959" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="bold" fill="#191919">Summary</text>
+  </g>
+  <g id="scope">
+    <rect x="90.0" y="77.0" width="892.0" height="32.0" fill="#EDEDED" stroke="none" stroke-width="1.6" />
+    <text x="536.0" y="99.246" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#191919">Proposed D1 behaviour — not implemented</text>
+  </g>
+  <g id="alternatives">
+    <rect x="7.0" y="547.0" width="985.0" height="421.0" fill="none" stroke="#505050" stroke-width="1.5" />
+  </g>
+  <g id="alt">
+    <rect x="7.0" y="547.0" width="55.0" height="31.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.5" />
+    <text x="34.5" y="568.746" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#191919">alt</text>
+  </g>
+  <g id="branch-divider">
+    <polyline points="7.0000,693.0000 992.0000,693.0000" fill="none" stroke="#555555" stroke-width="1.4" stroke-dasharray="5.6 4.199999999999999" />
+  </g>
+  <g id="guard-error">
+    <rect x="568.0" y="555.0" width="325.0" height="26.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="730.5" y="574.246" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#191919">[Required input is unanswered]</text>
+  </g>
+  <g id="guard-valid">
+    <rect x="568.0" y="699.0" width="325.0" height="26.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="730.5" y="718.246" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#191919">[Required inputs are answered]</text>
+  </g>
+  <g id="edit">
+    <rect x="197.0" y="158.0" width="10.0" height="801.0" fill="#D6D6D6" stroke="#505050" stroke-width="1.2" />
+  </g>
+  <g id="saved">
+    <rect x="361.0" y="215.0" width="10.0" height="744.0" fill="#D6D6D6" stroke="#505050" stroke-width="1.2" />
+  </g>
+  <g id="invalidate">
+    <rect x="728.0" y="310.0" width="10.0" height="173.0" fill="#D6D6D6" stroke="#505050" stroke-width="1.2" />
+  </g>
+  <g id="suppress">
+    <rect x="915.0" y="367.0" width="10.0" height="57.0" fill="#D6D6D6" stroke="#505050" stroke-width="1.2" />
+  </g>
+  <g id="validate">
+    <rect x="539.0" y="472.0" width="10.0" height="175.0" fill="#D6D6D6" stroke="#505050" stroke-width="1.2" />
+  </g>
+  <g id="apply">
+    <rect x="539.0" y="751.0" width="10.0" height="101.0" fill="#D6D6D6" stroke="#505050" stroke-width="1.2" />
+  </g>
+  <g id="publish">
+    <rect x="728.0" y="827.0" width="10.0" height="69.0" fill="#D6D6D6" stroke="#505050" stroke-width="1.2" />
+  </g>
+  <g id="display">
+    <rect x="915.0" y="885.0" width="10.0" height="74.0" fill="#D6D6D6" stroke="#505050" stroke-width="1.2" />
+  </g>
+  <g id="message-1">
+    <polygon points="187.3750,153.1875 197.0000,158.0000 187.3750,162.8125" fill="#343434" />
+    <polyline points="39.0000,158.0000 189.7812,158.0000" fill="none" stroke="#343434" stroke-width="1.75" />
+  </g>
+  <g id="action-1">
+    <rect x="44.0" y="112.0" width="149.0" height="40.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="118.5" y="127.869" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">Correct a</text>
+    <text x="118.5" y="147.929" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">condition answer</text>
+  </g>
+  <g id="step-1">
+    <ellipse cx="38.0" cy="158.0" rx="12.0" ry="12.0" fill="#191919" stroke="none" stroke-width="1.6" />
+    <text x="38.0" y="163.205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">1</text>
+  </g>
+  <g id="message-2">
+    <polygon points="351.3750,210.1875 361.0000,215.0000 351.3750,219.8125" fill="#343434" />
+    <polyline points="207.0000,215.0000 353.7812,215.0000" fill="none" stroke="#343434" stroke-width="1.75" />
+  </g>
+  <g id="action-2">
+    <rect x="210.0" y="169.0" width="146.0" height="40.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="283.0" y="184.869" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">Save corrected</text>
+    <text x="283.0" y="204.929" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">input</text>
+  </g>
+  <g id="step-2">
+    <ellipse cx="202.0" cy="215.0" rx="12.0" ry="12.0" fill="#191919" stroke="none" stroke-width="1.6" />
+    <text x="202.0" y="220.205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">2</text>
+  </g>
+  <g id="message-3">
+    <polygon points="380.6250,275.8125 371.0000,271.0000 380.6250,266.1875" fill="#343434" />
+    <polyline points="371.0000,252.0000 409.0000,252.0000 409.0000,271.0000 378.2188,271.0000" fill="none" stroke="#343434" stroke-width="1.75" />
+  </g>
+  <g id="action-3">
+    <rect x="415.0" y="251.5" width="205.0" height="20.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="517.5" y="267.399" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">Increment inputRevision</text>
+  </g>
+  <g id="step-3">
+    <ellipse cx="366.0" cy="252.0" rx="12.0" ry="12.0" fill="#191919" stroke="none" stroke-width="1.6" />
+    <text x="366.0" y="257.205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">3</text>
+  </g>
+  <g id="message-4">
+    <polygon points="718.3750,305.1875 728.0000,310.0000 718.3750,314.8125" fill="#343434" />
+    <polyline points="371.0000,310.0000 720.7812,310.0000" fill="none" stroke="#343434" stroke-width="1.75" />
+  </g>
+  <g id="action-4">
+    <rect x="410.0" y="284.0" width="275.0" height="20.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="547.5" y="299.899" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">Invalidate previous decision</text>
+  </g>
+  <g id="step-4">
+    <ellipse cx="366.0" cy="310.0" rx="12.0" ry="12.0" fill="#191919" stroke="none" stroke-width="1.6" />
+    <text x="366.0" y="315.205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">4</text>
+  </g>
+  <g id="message-5">
+    <polyline points="905.3750,362.1875 915.0000,367.0000 905.3750,371.8125" stroke="#343434" stroke-width="1.75" fill="none" />
+    <polyline points="738.0000,367.0000 915.0000,367.0000" fill="none" stroke="#343434" stroke-width="1.75" stroke-dasharray="7.0 5.25" />
+  </g>
+  <g id="action-5">
+    <rect x="743.0" y="321.0" width="168.0" height="40.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="827.0" y="336.869" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">Previous record</text>
+    <text x="827.0" y="356.929" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">is stale</text>
+  </g>
+  <g id="step-5">
+    <ellipse cx="733.0" cy="367.0" rx="12.0" ry="12.0" fill="#191919" stroke="none" stroke-width="1.6" />
+    <text x="733.0" y="372.205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">5</text>
+  </g>
+  <g id="message-6">
+    <polygon points="934.6250,427.8125 925.0000,423.0000 934.6250,418.1875" fill="#343434" />
+    <polyline points="925.0000,404.0000 963.0000,404.0000 963.0000,423.0000 932.2188,423.0000" fill="none" stroke="#343434" stroke-width="1.75" />
+  </g>
+  <g id="action-6">
+    <rect x="744.0" y="393.5" width="156.0" height="40.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="822.0" y="409.369" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">Suppress previous</text>
+    <text x="822.0" y="429.429" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">recommendation</text>
+  </g>
+  <g id="step-6">
+    <ellipse cx="920.0" cy="404.0" rx="12.0" ry="12.0" fill="#191919" stroke="none" stroke-width="1.6" />
+    <text x="920.0" y="409.205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">6</text>
+  </g>
+  <g id="message-7">
+    <polygon points="529.3750,467.1875 539.0000,472.0000 529.3750,476.8125" fill="#343434" />
+    <polyline points="371.0000,472.0000 531.7812,472.0000" fill="none" stroke="#343434" stroke-width="1.75" />
+  </g>
+  <g id="action-7">
+    <rect x="374.0" y="426.0" width="161.0" height="40.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="454.5" y="441.869" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">Request decision</text>
+    <text x="454.5" y="461.929" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">for current revision</text>
+  </g>
+  <g id="step-7">
+    <ellipse cx="366.0" cy="472.0" rx="12.0" ry="12.0" fill="#191919" stroke="none" stroke-width="1.6" />
+    <text x="366.0" y="477.205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">7</text>
+  </g>
+  <g id="message-8">
+    <polygon points="558.6250,531.8125 549.0000,527.0000 558.6250,522.1875" fill="#343434" />
+    <polyline points="549.0000,508.0000 587.0000,508.0000 587.0000,527.0000 556.2188,527.0000" fill="none" stroke="#343434" stroke-width="1.75" />
+  </g>
+  <g id="action-8">
+    <rect x="593.0" y="507.5" width="207.0" height="20.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="696.5" y="523.399" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">Validate required inputs</text>
+  </g>
+  <g id="step-8">
+    <ellipse cx="544.0" cy="508.0" rx="12.0" ry="12.0" fill="#191919" stroke="none" stroke-width="1.6" />
+    <text x="544.0" y="513.205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">8</text>
+  </g>
+  <g id="message-9">
+    <polyline points="216.6250,618.8125 207.0000,614.0000 216.6250,609.1875" stroke="#343434" stroke-width="1.75" fill="none" />
+    <polyline points="539.0000,614.0000 207.0000,614.0000" fill="none" stroke="#343434" stroke-width="1.75" stroke-dasharray="7.0 5.25" />
+  </g>
+  <g id="action-9">
+    <rect x="251.0" y="588.0" width="239.0" height="20.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="370.5" y="603.899" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">Return validation errors</text>
+  </g>
+  <g id="step-9">
+    <ellipse cx="544.0" cy="614.0" rx="12.0" ry="12.0" fill="#191919" stroke="none" stroke-width="1.6" />
+    <text x="544.0" y="619.205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">9</text>
+  </g>
+  <g id="message-10">
+    <polyline points="48.6250,674.8125 39.0000,670.0000 48.6250,665.1875" stroke="#343434" stroke-width="1.75" fill="none" />
+    <polyline points="197.0000,670.0000 39.0000,670.0000" fill="none" stroke="#343434" stroke-width="1.75" stroke-dasharray="7.0 5.25" />
+  </g>
+  <g id="action-10">
+    <rect x="44.0" y="624.0" width="146.0" height="40.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="117.0" y="639.869" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">Request missing</text>
+    <text x="117.0" y="659.929" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">answer</text>
+  </g>
+  <g id="step-10">
+    <ellipse cx="202.0" cy="670.0" rx="12.0" ry="12.0" fill="#191919" stroke="none" stroke-width="1.6" />
+    <text x="202.0" y="675.205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">10</text>
+  </g>
+  <g id="no-record">
+    <rect x="603.0" y="633.0" width="367.0" height="40.0" fill="#F1F1F1" stroke="#777777" stroke-width="1.2" />
+    <text x="786.5" y="658.899" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">No current recommendation is published</text>
+  </g>
+  <g id="message-11">
+    <polygon points="558.6250,774.8125 549.0000,770.0000 558.6250,765.1875" fill="#343434" />
+    <polyline points="549.0000,751.0000 587.0000,751.0000 587.0000,770.0000 556.2188,770.0000" fill="none" stroke="#343434" stroke-width="1.75" />
+  </g>
+  <g id="action-11">
+    <rect x="593.0" y="750.5" width="190.0" height="20.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="688.0" y="766.399" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">Apply versioned rules</text>
+  </g>
+  <g id="step-11">
+    <ellipse cx="544.0" cy="751.0" rx="12.0" ry="12.0" fill="#191919" stroke="none" stroke-width="1.6" />
+    <text x="544.0" y="756.205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">11</text>
+  </g>
+  <g id="message-12">
+    <polygon points="718.3750,822.1875 728.0000,827.0000 718.3750,831.8125" fill="#343434" />
+    <polyline points="549.0000,827.0000 720.7812,827.0000" fill="none" stroke="#343434" stroke-width="1.75" />
+  </g>
+  <g id="action-12">
+    <rect x="551.0" y="781.0" width="175.0" height="40.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="638.5" y="796.869" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">Publish record if</text>
+    <text x="638.5" y="816.929" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">revision is still current</text>
+  </g>
+  <g id="step-12">
+    <ellipse cx="544.0" cy="827.0" rx="12.0" ry="12.0" fill="#191919" stroke="none" stroke-width="1.6" />
+    <text x="544.0" y="832.205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">12</text>
+  </g>
+  <g id="message-13">
+    <polyline points="905.3750,880.1875 915.0000,885.0000 905.3750,889.8125" stroke="#343434" stroke-width="1.75" fill="none" />
+    <polyline points="738.0000,885.0000 915.0000,885.0000" fill="none" stroke="#343434" stroke-width="1.75" stroke-dasharray="7.0 5.25" />
+  </g>
+  <g id="action-13">
+    <text x="827.5" y="851.112" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="normal" fill="#191919">Supply the same</text>
+    <text x="827.5" y="869.992" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="normal" fill="#191919">current DecisionRecord</text>
+  </g>
+  <g id="step-13">
+    <ellipse cx="733.0" cy="885.0" rx="12.0" ry="12.0" fill="#191919" stroke="none" stroke-width="1.6" />
+    <text x="733.0" y="890.205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">13</text>
+  </g>
+  <g id="message-14">
+    <polyline points="48.6250,924.8125 39.0000,920.0000 48.6250,915.1875" stroke="#343434" stroke-width="1.75" fill="none" />
+    <polyline points="915.0000,920.0000 39.0000,920.0000" fill="none" stroke="#343434" stroke-width="1.75" stroke-dasharray="7.0 5.25" />
+  </g>
+  <g id="action-14">
+    <rect x="383.0" y="894.0" width="426.0" height="20.0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+    <text x="596.0" y="909.899" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">Show consistent outcome, reasons and summary</text>
+  </g>
+  <g id="step-14">
+    <ellipse cx="920.0" cy="920.0" rx="12.0" ry="12.0" fill="#191919" stroke="none" stroke-width="1.6" />
+    <text x="920.0" y="925.205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">14</text>
+  </g>
+  <g id="obsolete">
+    <rect x="429.0" y="929.0" width="446.0" height="30.0" fill="#F1F1F1" stroke="#777777" stroke-width="1.2" />
+    <text x="652.0" y="949.899" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" fill="#191919">Discard result if its inputRevision is obsolete</text>
+  </g>
+</svg>

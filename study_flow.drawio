@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="study_flow" name="Two-round synthetic review">
+    <mxGraphModel grid="1" gridSize="5" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="474" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="step-1" parent="1" value="1" vertex="1" style="shape=ellipse;rounded=0;html=0;whiteSpace=nowrap;fillColor=#343434;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#FFFFFF;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="21" width="42" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="title-1" parent="1" value="Materials" vertex="1" style="shape=rectangle;rounded=0;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#191919;fontFamily=Arial;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="70" y="19" width="180" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="detail-1" parent="1" value="14 snapshots of mockup v3, guide 1.0 and worksheet 1.1." vertex="1" style="shape=rectangle;rounded=0;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#191919;fontFamily=Arial;fontSize=22;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="260" y="10" width="736" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="step-2" parent="1" value="2" vertex="1" style="shape=ellipse;rounded=0;html=0;whiteSpace=nowrap;fillColor=#343434;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#FFFFFF;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="99" width="42" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="title-2" parent="1" value="Round 1" vertex="1" style="shape=rectangle;rounded=0;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#191919;fontFamily=Arial;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="70" y="97" width="180" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="detail-2" parent="1" value="6 models × 3 runs in separate chats = 18 outputs." vertex="1" style="shape=rectangle;rounded=0;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#191919;fontFamily=Arial;fontSize=22;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="260" y="88" width="736" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="separator-1" parent="1" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#A6A6A6;strokeWidth=1;endArrow=none;endFill=1;endSize=7;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="81" as="sourcePoint" />
+            <mxPoint x="995" y="81" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-1" parent="1" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#565656;strokeWidth=3;endArrow=none;endFill=1;endSize=7;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" source="step-1" target="step-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step-3" parent="1" value="3" vertex="1" style="shape=ellipse;rounded=0;html=0;whiteSpace=nowrap;fillColor=#343434;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#FFFFFF;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="177" width="42" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="title-3" parent="1" value="Image access" vertex="1" style="shape=rectangle;rounded=0;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#191919;fontFamily=Arial;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="70" y="175" width="180" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="detail-3" parent="1" value="Qwen could not see the snapshots. The researcher excluded its 3&#10;runs and retained 15 outputs." vertex="1" style="shape=rectangle;rounded=0;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#191919;fontFamily=Arial;fontSize=22;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="260" y="166" width="736" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="separator-2" parent="1" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#A6A6A6;strokeWidth=1;endArrow=none;endFill=1;endSize=7;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="159" as="sourcePoint" />
+            <mxPoint x="995" y="159" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-2" parent="1" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#565656;strokeWidth=3;endArrow=none;endFill=1;endSize=7;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" source="step-2" target="step-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step-4" parent="1" value="4" vertex="1" style="shape=ellipse;rounded=0;html=0;whiteSpace=nowrap;fillColor=#343434;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#FFFFFF;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="255" width="42" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="title-4" parent="1" value="Consolidation" vertex="1" style="shape=rectangle;rounded=0;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#191919;fontFamily=Arial;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="70" y="253" width="180" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="detail-4" parent="1" value="With LLM assistance, one researcher grouped the findings by screen&#10;and meaning into 21 candidate issues." vertex="1" style="shape=rectangle;rounded=0;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#191919;fontFamily=Arial;fontSize=22;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="260" y="244" width="736" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="separator-3" parent="1" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#A6A6A6;strokeWidth=1;endArrow=none;endFill=1;endSize=7;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="237" as="sourcePoint" />
+            <mxPoint x="995" y="237" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-3" parent="1" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#565656;strokeWidth=3;endArrow=none;endFill=1;endSize=7;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" source="step-3" target="step-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step-5" parent="1" value="5" vertex="1" style="shape=ellipse;rounded=0;html=0;whiteSpace=nowrap;fillColor=#343434;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#FFFFFF;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="333" width="42" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="title-5" parent="1" value="Round 2" vertex="1" style="shape=rectangle;rounded=0;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#191919;fontFamily=Arial;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="70" y="331" width="180" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="detail-5" parent="1" value="5 models each assessed all 21 issues. They rated severity from 1 to 4&#10;for issues they confirmed." vertex="1" style="shape=rectangle;rounded=0;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#191919;fontFamily=Arial;fontSize=22;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="260" y="322" width="736" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="separator-4" parent="1" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#A6A6A6;strokeWidth=1;endArrow=none;endFill=1;endSize=7;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="315" as="sourcePoint" />
+            <mxPoint x="995" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-4" parent="1" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#565656;strokeWidth=3;endArrow=none;endFill=1;endSize=7;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" source="step-4" target="step-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step-6" parent="1" value="6" vertex="1" style="shape=ellipse;rounded=0;html=0;whiteSpace=nowrap;fillColor=#343434;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#FFFFFF;fontFamily=Arial;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="411" width="42" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="title-6" parent="1" value="Consensus" vertex="1" style="shape=rectangle;rounded=0;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#191919;fontFamily=Arial;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="70" y="409" width="180" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="detail-6" parent="1" value="After Round 1 the threshold changed from 4 of 6 to 3 of 5&#10;confirmations. 17 issues met it." vertex="1" style="shape=rectangle;rounded=0;html=0;whiteSpace=nowrap;fillColor=none;strokeColor=none;strokeWidth=1.6;dashed=0;dashPattern=4 3;fontColor=#191919;fontFamily=Arial;fontSize=22;fontStyle=0;align=left;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="260" y="400" width="736" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="separator-5" parent="1" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#A6A6A6;strokeWidth=1;endArrow=none;endFill=1;endSize=7;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="393" as="sourcePoint" />
+            <mxPoint x="995" y="393" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-5" parent="1" edge="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;strokeColor=#565656;strokeWidth=3;endArrow=none;endFill=1;endSize=7;startArrow=none;dashed=0;dashPattern=4 3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" source="step-5" target="step-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

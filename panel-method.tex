@@ -1,0 +1,31 @@
+\section{Two-round synthetic panel}\label{sec:panelmethod}
+Figure~\ref{fig:flow} summarises the review. The version 1.0 guide for Second Circuit v3 contains 14 snapshots of a fictional Loop S1 smartphone. The response worksheet v1.1 contains eight core questions, issue records and four optional software engineering questions. Appendices~\ref{app:guide} and~\ref{app:worksheet} reproduce the instruments. The researcher rule panel in Appendix~\ref{app:rules} was separate from the core sequence.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{study_flow.pdf}
+\caption[Two-round review and image exclusion]{Synthetic review from the snapshot package to the second-round vote. Print adaptation of the study flow in the panel report.}\label{fig:flow}
+\end{figure}
+
+\subsection{Round 1 and image access}
+Six chat assistants each received the guide and worksheet in three new conversations, producing 18 outputs. No assistant received another assistant's response in this round. The prompt requested observations and inferences separately and permitted \emph{Cannot assess}. It asked for an initial interpretation at A05. The requested sequence then covered A06, the rest of A, B01--B02 and C01--C03. All snapshots were supplied together. The requested order could not guarantee blind first impressions.
+
+Image access was checked through the assistants' statements about what they could read. All three Qwen runs reported that the snapshot images were inaccessible. They were excluded, leaving 15 usable runs from ChatGPT, Claude, DeepSeek, Gemini and Mistral. Some answers named a different model from the platform used. Platform names identify the five voting sources throughout. In the panel analysis, \emph{model} refers to a platform, without implying a particular version.
+
+The guide reserves zero for an overall check with no identified issue. Issue severities range from 1 (minor presentation) through 2 (confusion or extra effort) and 3 (major misunderstanding or obstruction) to 4 (potentially serious misinterpretation). The worksheet's verbal priority categories remain separate. No numeric score was inferred from a verbal priority or an unassessable answer.
+
+\subsection{Consolidation and Round 2}
+One researcher, assisted by an LLM, grouped observations by snapshot and meaning into 21 candidate issues, I01--I21. Each retained its reporting model count, run count and severity range. No second coder independently reproduced the grouping. The complete prompts in Appendix~\ref{app:prompts} preserve the wording and the feedback shown.
+
+Each retained platform received its own three first-round files, the guide, the worksheet and the anonymised candidate list with counts and severity ranges. The prompt described counts as information only. For each issue the model chose confirm, reject or unsure and was asked to give a snapshot-based reason. Only confirmations received severity 1--4. Additional suggestions were recorded separately. Mistral directly inspected only the three dialog images A06, B02 and C02 in Round~2 and used the text layer for the other screens.
+
+\section{Decision rules and analysis}\label{sec:analysis}
+The initial plan used four confirmations out of six. After Round~1, excluding Qwen changed this to three out of five. This is a protocol deviation. The applied rule is a simple majority and has a lower proportion than the initial rule. Three rejections also constitute a majority. All other outcomes are unresolved. The sensitivity analysis omits Mistral and requires three votes out of four for either majority.
+
+For each issue the median and interquartile range (IQR) use only confirming scores. The quartiles use linear interpolation at the 25th and 75th percentiles. An IQR of at least two indicates disputed severity. A single score has a median and zero spread but cannot form a pair for estimating agreement.
+
+Krippendorff's $\alpha$ compares observed with expected disagreement~\cite{Krippendorff2011}. Nominal disagreement distinguishes all three decisions. Ordinal disagreement uses squared distances between frequency-weighted category midranks among pairable scores. A rejected or unsure vote contributes no severity. The pairwise comparison groups reject and unsure together as non-confirmations. Spearman's rank correlation uses tied ranks across issues, comparing distinct reporting models in Round~1 with confirmations in Round~2. Its two-sided asymptotic $p$-value is descriptive because the second round reused the first-round list and disclosed support.
+
+\section{Ethics, data and AI assistance}\label{sec:ethics}
+The materials describe fictional devices and services. The task required no real device records or user photographs. The guide contains the researcher's name and contact address. The second round also supplied earlier model responses and the consolidated list. No completed human worksheet or personal testimony forms part of the findings. The primary study records are the two instruments, the \emph{Second Circuit} Round~2 workbook and the \emph{Synthetic Expert Panel Evaluation} report dated 23 December 2026. Recorded votes and the workbook results sheet take precedence over narrative summaries.
+
+LLM tools assisted with the prompts, consolidation and panel report. ChatGPT also assisted with the thesis revision, literature checks, inspection of the supplied snapshots, analysis scripts and typesetting. These activities are distinct from the recorded panel votes. The outstanding administrative and provenance details are identified in Appendix~\ref{app:records}. No institutional clearance or approval of a provider is inferred from access to the materials.

@@ -1,0 +1,33 @@
+\chapter{Analysis and Discussion}\label{ch:discussion}
+\section{Interpretation against existing research}
+\opp{O-07}{Indykov et al.~\cite{Indykov2025} provide a vocabulary for the tactics. The comparison specifies where an adaptation is necessary. A confirmation step changes the rule input vocabulary. Once that vocabulary includes a valid expression of uncertainty, each summary must distinguish it from a missing response. Componentisation can isolate a policy change in CT1 only while the meaning visible at the boundary stays stable. Traceability through a branch identifier is a design proposal in this study. Its effectiveness cannot be inferred from the catalogue.}
+
+\input{chapters/panel-discussion}
+
+\oppsec{sec:transfer}{Contribution beyond the application}
+The design problem may recur in other mobile decision-support systems. Recognition can be uncertain, and the evidence behind a recommendation can change independently. The approach may transfer where uncertainty, consent constraints and provenance needs are similar.
+
+\opp{O-03}{The transferable proposition is that agreement at a single instant and validity over time impose different requirements. Two views can agree perfectly on a withdrawn decision. Conversely, after a correction they can both withhold advice and still disagree about why. Comparing only the rendered outcome misses both faults. The checks are therefore separate. Resolve the current dependencies, then compare the outcome, decisive condition and material unknowns across its projections.}
+
+\opp{O-03}{Consider a mobile maintenance adviser that stores an equipment inspection and displays a next action in a job summary. An engineer could substitute an inspection identifier for the case, a corrected observation for the user report, and a revised maintenance bulletin for the environmental source. Replay CT2 after the correction and CT3 after the bulletin is withdrawn. The expected action must come from the local policy. No e-waste rule transfers with the pattern. This example illustrates reuse and has not been evaluated.}
+
+\opp{O-03}{The argument weakens when a decision is displayed once, dependencies are immutable, or different roles are intentionally authorised to see different detail. In the last case the contract must specify which omissions are legitimate. Requiring identical text in all views would be an inappropriate test of consistency.}
+
+\oppsec{sec:limits}{Technical complexity and excluded attributes}
+\opp{O-05}{The chosen attributes help expose the cost of coordinating a decision. A wider assessment could change the choice. Reliability concerns include failure of the shared service and the availability of fresh records offline. Security concerns include who may alter reports or issue a trusted rule update. A version match alone proves neither authority nor integrity. Recommendation accuracy requires a justified rule and an independent reference assessment. A consistently wrong answer may be easy to explain. None of these properties can be ranked from the supplied screens.}
+
+\opp{O-01}{The proposed D1 design concentrates the decision and the consequences of an error in it. A common defect can propagate consistently. Conversely, D0 consumers can agree if their rules are generated from the same specification. These counterexamples rule out choosing an alternative from the number of components alone. Given the stated assumptions, the comparison shows which responsibilities each component must fulfil. It leaves actual defect rates, change effort and execution costs open.}
+
+\oppsec{sec:validity}{Threats to validity and reliability}
+\opp{O-01}{\textbf{Construct validity.} A structural dependency is a proxy for possible change impact. It does not measure effort. Photograph exposure covers one data flow. Availability of a fallback does not measure responsiveness. The screens permit inspection of wording and visible relationships, but cannot demonstrate editing, invalidation, shared state or comprehension.}
+
+\opp{O-02}{\textbf{Internal validity.} The researcher specified both alternatives and consolidated the issues with LLM assistance. No independent coder checked the grouping. The complete guide made later screens available before the initial answers were recorded. Feedback included counts and earlier outputs. Anchoring, agreeableness and unequal image access are plausible explanations for part of the pattern. The design cannot separate their effects.}
+
+\opp{O-04}{\textbf{External validity.} The study concerns a fictional phone, a fixed rule set and a limited set of assigned cases. It omits unanticipated inputs, real service constraints and actual repair outcomes. No human expert baseline or user study supports generalisation to practice. The transfer conditions in Section~\ref{sec:transfer} are proposals for comparative work.}
+
+\opp{O-02}{\textbf{Conclusion validity.} Correlated runs do not enlarge the number of independent reviewers. The threshold changed after Round~1. With five platforms, a single vote can change the status of a borderline issue. Round~2 presented the candidates from Round~1 together with their initial support. The association between rounds therefore cannot establish independent replication. Severity describes the subset that confirmed an issue. Low agreement and the sensitivity analysis limit how finely the list can be prioritised.}
+
+\opp{O-02}{\textbf{Reliability.} The prompts, issue identifiers, decision matrix and run log allow the summaries to be checked. Consumer interfaces left sampling settings, tools and exact versions uncontrolled. Platform labels do not resolve model identity. A repeat may yield different observations. The workbook flags one potentially incomplete first-round file. The archived copies and inclusion decision are discussed in Appendix~\ref{app:records}.}
+
+\section{Practical implications}
+\opp{O-03}{Begin with a decision that survives an edit. List the minimum facts and reasons every view must preserve, identify what can change independently and decide how a consumer discovers a change. Then try an out-of-order reply and a withdrawn source. If a reader cannot tell whether the result is still valid, the contract or its use needs revision. If all the information is available and the screen hides it, change the presentation first.}

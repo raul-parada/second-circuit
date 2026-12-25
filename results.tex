@@ -1,0 +1,72 @@
+\chapter{Results}\label{ch:results}
+\section{Study execution and evidence base}
+\opp{O-07}{The completed work comprises a specification, a comparison by inspection and a synthetic review of predefined screens. Sections~\ref{sec:applicability} and~\ref{sec:traces} report what follows from the design assumptions. Section~\ref{sec:panelresults} reports the votes separately. Section~\ref{sec:guidance} uses the two sources for different purposes. No practitioner assessment, user study or executable comparison was completed.}
+
+\oppsec{sec:applicability}{RQ1. Tactic applicability and adaptations}
+\opp{O-07}{Table~\ref{tab:fit} identifies where the three tactics described in Chapter~\ref{ch:background} fit. Their relevance here depends on what the software can know. The recognition adapter can propose a category but cannot supply a missing report about the condition of a particular phone.}
+\begin{table}[htbp]\centering\tighttable\oppcolour
+\oppcap{tab:fit}{Applicability and boundaries of three tactics}{Design-level applicability and counterexamples for RQ1}
+\begin{tabularx}{\linewidth}{@{}L{.27\linewidth}YY@{}}\toprule
+Tactic and constraint & Adaptation & Exception or cost\\\midrule
+AT9. Components change at different rates. & Separate identification from pathway rules. Exchange explicit facts and revisions at the boundary. & A new meaning for an existing field can still require changes in every consumer.\\
+AT4. Condition cannot be established from the category. & Request confirmation, retain its source and allow uncertainty as an answer. & A report of no concern cannot establish safety. Additional questions can impose effort.\\
+AT11. Policy has ordered conditions. & Give each branch a stable reason and a version within the rule set. & A condition outside the rule vocabulary requires abstention or review. A trace can explain a poor rule.\\\bottomrule
+\end{tabularx}\end{table}
+
+\opp{O-01}{The tactics interact. Allowing a person to answer \emph{Not sure} changes the set of valid inputs to the rule engine. A Boolean field would either discard the answer or turn it into a definite answer. Separating components without changing this contract would preserve the ambiguity.}
+
+\oppsec{sec:traces}{RQ2. Matched change and failure scenarios}
+\opp{O-04}{The starting point is the ordered specification reproduced in Figure~\ref{fig:rules}. Table~\ref{tab:branches} follows one example for each branch. The last two examples are deductions from the rule panel. They were never presented as additional snapshots or counted as panel observations.}
+
+\begin{table}[htbp]\centering\tighttable\oppcolour
+\oppcap{tab:branches}{Branch checks against R-01 v0.1}{Expected branches under R-01 v0.1. The first matching condition determines the response.}
+\begin{tabularx}{\linewidth}{@{}L{.17\linewidth}L{.19\linewidth}L{.22\linewidth}Y@{}}\toprule
+Example & Power & Safety report & Expected response\\\midrule
+A & Yes & None reported & Conditional repair assessment. Safety remains unverified.\\
+B & Yes & Not sure & Insufficient information. Options remain unranked.\\
+C & Not sure & Concern reported & Concern takes precedence. Withhold a pathway.\\
+Boundary & Unanswered & Concern reported & Request missing input before comparison.\\
+Boundary & No & None reported & Assessment needed. No repair recommendation.\\\bottomrule
+\end{tabularx}\end{table}
+
+\opp{O-04}{The examples also give a way to check priority across the full declared input domain. Table~\ref{tab:domain} expands the ordered rules for the two fields only. An unanswered field takes precedence over a concern in this specification because comparison is blocked before a decision is issued. This ordering is a property of the fictional form. Its suitability for communicating a reported concern requires expert review.}
+
+\begin{table}[htbp]\centering\tighttable\oppcolour
+\oppcap{tab:domain}{Decision branches for the declared input pairs}{Analytical expansion of R-01 v0.1. Rows give power and columns give the safety report.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccc@{}}\toprule
+Power & None reported & Concern reported & Not sure & Unanswered\\\midrule
+Yes & Repair & Concern & Uncertain & Missing\\
+No & Assess & Concern & Uncertain & Missing\\
+Not sure & Uncertain & Concern & Uncertain & Missing\\
+Unanswered & Missing & Missing & Missing & Missing\\\bottomrule
+\end{tabular*}
+\par\smallskip\raggedright
+Missing blocks comparison. Concern withholds a pathway. Uncertain lists unranked options. Assess requests assessment without recommending repair. Repair means a conditional repair assessment only.
+\end{table}
+
+\opp{O-01}{Case C shows why identifying a rule set alone does not explain which condition determined the result. The power answer is uncertain, as is the safety answer in B. Applying an uncertainty check before the concern check would give C the same explanation as B. Both paths could display R-01 v0.1 and withhold a recommendation. A test of the outcome alone would miss the error. A test must also compare the reason and the unknown field.}
+
+\subsection[CT1. A rule or reason changes]{{\oppcolour CT1. A rule or reason changes}}
+\opp{O-07}{Suppose the condition governing a conditional assessment changes but the text for an unchanged outcome remains suitable. D0 requires all three derivations to use the new rule before presenting the case together. This can be done with a common versioned library and a release check. With D1 the service can change the condition internally if the exported meaning and reason vocabulary stay stable. An old saved result must still be invalidated in either design.}
+
+\opp{O-01}{Now split a reason into two codes. The D1 service can publish a code that an older summary does not recognise. Treating the unknown code as a generic positive reason loses the new distinction. The proposed check pairs each supported consumer version with the revised codes and requires an explicit unavailable state for unsupported meanings. A coordinated contract change can therefore cost more than an internal rule edit. The comparison identifies the checks a change requires. It gives no estimate of the effort involved.}
+
+\subsection[CT2. A corrected answer overtakes a result]{{\oppcolour CT2. A corrected answer overtakes a result}}
+\opp{O-06}{Start from Case A and replace \emph{None reported} with \emph{Not sure}. This is a hypothetical transition between examples. In D0 the summary, explanation and outcome each need to discard the earlier revision. If the summary alone reuses its cached value, it can still suggest a repair assessment while the outcome withholds it. In D1 the service invalidates the record and publishes the B decision against the new revision. A view holding a private copy can still display A.}
+
+\opp{O-06}{To check this failure, deliver the reply for A after the reply for B, then reopen the summary. No current view should show the repair assessment. Each should retain the uncertain report and the reason for withholding advice. Repeat after restart with an equal revision number in another case. A revision check without a case identifier would admit the old reply.}
+
+\subsection[CT3. Evidence is withdrawn]{{\oppcolour CT3. Evidence is withdrawn}}
+\opp{O-06}{Assume a future comparison uses a replacement baseline that a provider withdraws. The user has made no edits. A D0 consumer that checks only the input revision will reuse the old comparison. Each affected view must resolve its dependency on the withdrawn baseline. D1 can record the dependency once, but invalidation must reach every copy. A changed label cannot repair a number calculated against the former baseline.}
+
+\opp{O-06}{Check both dependency cases. If the baseline only informed environmental context, suppress that comparison and retain the independent condition assessment. If it determined a ranking, withdraw the ranking and reasons together, explain the change and require a fresh decision as in Section~\ref{sec:freshness}. The qualitative v3 screen has no such computed ranking. This is a prospective design test.}
+
+\subsection[Supplementary placement scenarios]{{\oppcolour Supplementary placement scenarios}}
+\opp{O-05}{For QS-P the remote route must stop before transmission when the user declines. Manual selection can still provide a category. A local recogniser avoids that remote image path, although storage and logging remain separate exposure questions. For QS-R an unavailable remote recogniser must return an explicit failure and leave manual entry accessible. A local adapter removes the network dependency from that step, but may be too slow or inaccurate on a target device. Neither conclusion predicts a response time. Both D0 and D1 can sit behind either adapter.}
+
+\input{chapters/panel-results}
+
+\oppsec{sec:guidance}{RQ3. Conditional recommendations}
+\opp{O-03}{Consider a common versioned record when the outcome, explanation and summary can be reopened independently. Prefer it if one service can authorise publication and readers can check that the record is current. CT2 shows why the guard is needed even with central derivation. I12 illustrates why the record must also say which unknowns remain material. The vote identifies a candidate omission. The correction trace supplies the reason to check a revision.}
+
+\opp{O-07}{Where all views use the same immutable input in a single release, D0 with one tested rule library may be sufficient. CT1 offers no basis for predicting a maintenance advantage for D1 in that case. Where external evidence can expire separately, track its dependencies and suppress only affected statements (CT3). These recommendations are conditional on what must agree, how long a decision survives and who can update its evidence.}

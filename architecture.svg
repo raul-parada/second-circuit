@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="150mm" height="98.7mm" viewBox="0 0 1000 658" version="1.1">
+  <title>D1 and D0</title>
+  <rect x="0" y="0" width="1000.0" height="658.0" fill="#FFFFFF" />
+  <g id="d1-panel">
+    <rect x="4.0" y="4.0" width="492.0" height="650.0" fill="#FAFAFA" stroke="#B1B1B1" stroke-width="1.2" />
+  </g>
+  <g id="d1-title">
+    <rect x="4.0" y="4.0" width="492.0" height="48.0" fill="#343434" stroke="#343434" stroke-width="1.2" />
+    <text x="250.0" y="35.634" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">D1 — Shared, versioned decision record</text>
+  </g>
+  <g id="d1-inputs">
+    <rect x="97.0" y="78.0" width="306.0" height="68.0" fill="#FFFFFF" stroke="#343434" stroke-width="1.6" />
+    <text x="250.0" y="107.14" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">Confirmed inputs</text>
+    <text x="250.0" y="130.74" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">and decision rules</text>
+  </g>
+  <g id="d1-Summary">
+    <rect x="15.0" y="441.0" width="146.0" height="65.0" fill="#FFFFFF" stroke="#343434" stroke-width="1.6" />
+    <text x="88.0" y="468.64" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">Summary</text>
+    <text x="88.0" y="492.24" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">view</text>
+  </g>
+  <g id="d1-Outcome">
+    <rect x="177.0" y="441.0" width="146.0" height="65.0" fill="#FFFFFF" stroke="#343434" stroke-width="1.6" />
+    <text x="250.0" y="468.64" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">Outcome</text>
+    <text x="250.0" y="492.24" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">view</text>
+  </g>
+  <g id="d1-Explanation">
+    <rect x="339.0" y="441.0" width="146.0" height="65.0" fill="#FFFFFF" stroke="#343434" stroke-width="1.6" />
+    <text x="412.0" y="468.64" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">Explanation</text>
+    <text x="412.0" y="492.24" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">view</text>
+  </g>
+  <g id="d1-review">
+    <rect x="15.0" y="544.0" width="470.0" height="94.0" fill="#FFFFFF" stroke="#616161" stroke-width="1.4" stroke-dasharray="5.6 4.199999999999999" />
+  </g>
+  <g id="d1-prompt">
+    <text x="250.0" y="568.593" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="bold" fill="#191919">Review question</text>
+  </g>
+  <g id="d1-question">
+    <text x="250.0" y="597.383" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="normal" fill="#191919">Does the shared contract simplify consistency</text>
+    <text x="250.0" y="619.803" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="normal" fill="#191919">while introducing coordination obligations?</text>
+  </g>
+  <g id="d0-panel">
+    <rect x="504.0" y="4.0" width="492.0" height="650.0" fill="#FAFAFA" stroke="#B1B1B1" stroke-width="1.2" />
+  </g>
+  <g id="d0-title">
+    <rect x="504.0" y="4.0" width="492.0" height="48.0" fill="#343434" stroke="#343434" stroke-width="1.2" />
+    <text x="750.0" y="35.634" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">D0 — Independent derivation</text>
+  </g>
+  <g id="d0-inputs">
+    <rect x="597.0" y="78.0" width="306.0" height="68.0" fill="#FFFFFF" stroke="#343434" stroke-width="1.6" />
+    <text x="750.0" y="107.14" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">Confirmed inputs</text>
+    <text x="750.0" y="130.74" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">and decision rules</text>
+  </g>
+  <g id="d0-Summary">
+    <rect x="515.0" y="441.0" width="146.0" height="65.0" fill="#FFFFFF" stroke="#343434" stroke-width="1.6" />
+    <text x="588.0" y="468.64" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">Summary</text>
+    <text x="588.0" y="492.24" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">view</text>
+  </g>
+  <g id="d0-Outcome">
+    <rect x="677.0" y="441.0" width="146.0" height="65.0" fill="#FFFFFF" stroke="#343434" stroke-width="1.6" />
+    <text x="750.0" y="468.64" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">Outcome</text>
+    <text x="750.0" y="492.24" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">view</text>
+  </g>
+  <g id="d0-Explanation">
+    <rect x="839.0" y="441.0" width="146.0" height="65.0" fill="#FFFFFF" stroke="#343434" stroke-width="1.6" />
+    <text x="912.0" y="468.64" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">Explanation</text>
+    <text x="912.0" y="492.24" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">view</text>
+  </g>
+  <g id="d0-review">
+    <rect x="515.0" y="544.0" width="470.0" height="94.0" fill="#FFFFFF" stroke="#616161" stroke-width="1.4" stroke-dasharray="5.6 4.199999999999999" />
+  </g>
+  <g id="d0-prompt">
+    <text x="750.0" y="568.593" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="bold" fill="#191919">Review question</text>
+  </g>
+  <g id="d0-question">
+    <text x="750.0" y="597.383" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="normal" fill="#191919">How are rule changes and input corrections</text>
+    <text x="750.0" y="619.803" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="normal" fill="#191919">propagated consistently to all three components?</text>
+  </g>
+  <g id="service">
+    <rect x="82.0" y="179.0" width="336.0" height="68.0" fill="#FFFFFF" stroke="#343434" stroke-width="1.6" />
+    <text x="250.0" y="208.14" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">Decision service</text>
+    <text x="250.0" y="231.74" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="normal" fill="#191919">Derives outcome and reasons</text>
+  </g>
+  <g id="record">
+    <rect x="54.0" y="280.0" width="392.0" height="121.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.6" />
+  </g>
+  <g id="record-name">
+    <text x="250.0" y="306.44" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="bold" fill="#191919">DecisionRecord</text>
+  </g>
+  <g id="record-rule">
+    <polyline points="54.0000,318.0000 446.0000,318.0000" fill="none" stroke="#343434" stroke-width="1.25" />
+  </g>
+  <g id="record-attributes">
+    <text x="250.0" y="343.173" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="normal" fill="#191919">inputRevision · ruleVersion</text>
+    <text x="250.0" y="365.593" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="normal" fill="#191919">outcomeCode · reasonCodes</text>
+    <text x="250.0" y="388.013" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="normal" fill="#191919">unknownFields · limitations</text>
+  </g>
+  <g id="d1-in">
+    <polygon points="254.8500,169.3000 250.0000,179.0000 245.1500,169.3000" fill="#343434" />
+    <polyline points="250.0000,146.0000 250.0000,171.7250" fill="none" stroke="#343434" stroke-width="1.8" />
+  </g>
+  <g id="publish">
+    <polygon points="254.8500,270.3000 250.0000,280.0000 245.1500,270.3000" fill="#343434" />
+    <polyline points="250.0000,247.0000 250.0000,272.7250" fill="none" stroke="#343434" stroke-width="1.8" />
+  </g>
+  <g id="consume-Summary">
+    <polygon points="92.8500,431.3000 88.0000,441.0000 83.1500,431.3000" fill="#343434" />
+    <polyline points="88.0000,401.0000 88.0000,433.7250" fill="none" stroke="#343434" stroke-width="1.8" />
+  </g>
+  <g id="component-Summary">
+    <rect x="515.0" y="280.0" width="146.0" height="121.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.6" />
+  </g>
+  <g id="component-Summary-name">
+    <text x="588.0" y="306.626" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#191919">Summary</text>
+    <text x="588.0" y="327.866" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#191919">component</text>
+  </g>
+  <g id="component-Summary-line">
+    <polyline points="515.0000,341.0000 661.0000,341.0000" fill="none" stroke="#343434" stroke-width="1.25" />
+  </g>
+  <g id="component-Summary-action">
+    <text x="588.0" y="365.883" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="normal" fill="#191919">Derives</text>
+    <text x="588.0" y="388.303" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="normal" fill="#191919">summary</text>
+  </g>
+  <g id="d0-in-Summary">
+    <polygon points="592.8500,270.3000 588.0000,280.0000 583.1500,270.3000" fill="#343434" />
+    <polyline points="750.0000,146.0000 750.0000,215.0000 588.0000,215.0000 588.0000,272.7250" fill="none" stroke="#343434" stroke-width="1.8" />
+  </g>
+  <g id="d0-out-Summary">
+    <polygon points="592.8500,431.3000 588.0000,441.0000 583.1500,431.3000" fill="#343434" />
+    <polyline points="588.0000,401.0000 588.0000,433.7250" fill="none" stroke="#343434" stroke-width="1.8" />
+  </g>
+  <g id="consume-Outcome">
+    <polygon points="254.8500,431.3000 250.0000,441.0000 245.1500,431.3000" fill="#343434" />
+    <polyline points="250.0000,401.0000 250.0000,433.7250" fill="none" stroke="#343434" stroke-width="1.8" />
+  </g>
+  <g id="component-Outcome">
+    <rect x="677.0" y="280.0" width="146.0" height="121.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.6" />
+  </g>
+  <g id="component-Outcome-name">
+    <text x="750.0" y="306.626" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#191919">Outcome</text>
+    <text x="750.0" y="327.866" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#191919">component</text>
+  </g>
+  <g id="component-Outcome-line">
+    <polyline points="677.0000,341.0000 823.0000,341.0000" fill="none" stroke="#343434" stroke-width="1.25" />
+  </g>
+  <g id="component-Outcome-action">
+    <text x="750.0" y="365.883" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="normal" fill="#191919">Derives</text>
+    <text x="750.0" y="388.303" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="normal" fill="#191919">outcome</text>
+  </g>
+  <g id="d0-in-Outcome">
+    <polygon points="754.8500,270.3000 750.0000,280.0000 745.1500,270.3000" fill="#343434" />
+    <polyline points="750.0000,146.0000 750.0000,272.7250" fill="none" stroke="#343434" stroke-width="1.8" />
+  </g>
+  <g id="d0-out-Outcome">
+    <polygon points="754.8500,431.3000 750.0000,441.0000 745.1500,431.3000" fill="#343434" />
+    <polyline points="750.0000,401.0000 750.0000,433.7250" fill="none" stroke="#343434" stroke-width="1.8" />
+  </g>
+  <g id="consume-Explanation">
+    <polygon points="416.8500,431.3000 412.0000,441.0000 407.1500,431.3000" fill="#343434" />
+    <polyline points="412.0000,401.0000 412.0000,433.7250" fill="none" stroke="#343434" stroke-width="1.8" />
+  </g>
+  <g id="component-Explanation">
+    <rect x="839.0" y="280.0" width="146.0" height="121.0" fill="#EAEAEA" stroke="#343434" stroke-width="1.6" />
+  </g>
+  <g id="component-Explanation-name">
+    <text x="912.0" y="306.626" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#191919">Explanation</text>
+    <text x="912.0" y="327.866" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#191919">component</text>
+  </g>
+  <g id="component-Explanation-line">
+    <polyline points="839.0000,341.0000 985.0000,341.0000" fill="none" stroke="#343434" stroke-width="1.25" />
+  </g>
+  <g id="component-Explanation-action">
+    <text x="912.0" y="365.883" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="normal" fill="#191919">Derives</text>
+    <text x="912.0" y="388.303" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="normal" fill="#191919">reasons</text>
+  </g>
+  <g id="d0-in-Explanation">
+    <polygon points="916.8500,270.3000 912.0000,280.0000 907.1500,270.3000" fill="#343434" />
+    <polyline points="750.0000,146.0000 750.0000,215.0000 912.0000,215.0000 912.0000,272.7250" fill="none" stroke="#343434" stroke-width="1.8" />
+  </g>
+  <g id="d0-out-Explanation">
+    <polygon points="916.8500,431.3000 912.0000,441.0000 907.1500,431.3000" fill="#343434" />
+    <polyline points="912.0000,401.0000 912.0000,433.7250" fill="none" stroke="#343434" stroke-width="1.8" />
+  </g>
+  <g id="ask-d1">
+    <polygon points="173.5500,534.9000 169.0000,544.0000 164.4500,534.9000" fill="#616161" />
+    <polyline points="169.0000,401.0000 169.0000,537.1750" fill="none" stroke="#616161" stroke-width="1.4" stroke-dasharray="5.6 4.199999999999999" />
+  </g>
+  <g id="ask-d0">
+    <polygon points="673.5500,534.9000 669.0000,544.0000 664.4500,534.9000" fill="#616161" />
+    <polyline points="638.0000,401.0000 638.0000,421.0000 669.0000,421.0000 669.0000,537.1750" fill="none" stroke="#616161" stroke-width="1.4" stroke-dasharray="5.6 4.199999999999999" />
+  </g>
+</svg>

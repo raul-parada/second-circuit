@@ -1,0 +1,35 @@
+\chapter{Introduction}
+\label{ch:introduction}
+\section{Context and problem}
+Decision support for electronic waste (e-waste) may help people compare repair, reuse and recycling pathways. A device label alone is insufficient. Recommendations depend on condition, expected remaining service life, available services and assumptions about replacement. A photograph alone does not establish these facts. The user decides what to do with the device.
+
+This thesis treats requirements as contextual inputs and architecture as the object of investigation. Indykov et al.\ \cite{Indykov2025} reviewed 206 primary sources on machine learning (ML) in software systems. They reported 11 common quality attributes, 16 architectural tactics and 85 potential quality trade-offs. Section 5.6 of that review calls for investigation of relevance and applicability in different domains and verification and refinement of trade-offs in industrial settings. This study examines applicability in mobile e-waste decision support.
+
+\opp{O-03}{Consider a user who first reports that a phone powers on and later corrects the answer. A summary copied from the first decision can still look plausible. Even a correct explanation of that earlier decision would misrepresent the current case. Which component must detect the change, and what must it invalidate? How can a view tell that an explanation belongs to the decision it displays?}
+
+Three tensions motivate investigation. First, transmitting photographs may enable a remotely hosted recognition service but creates an additional data flow and dependency. Local inference avoids that transmission, yet its performance and recognition suitability cannot be assumed. Second, modular recognition, recommendation, and environmental-evidence interfaces may isolate changes while introducing schema coordination and compatibility obligations. Third, human confirmation can expose recognition uncertainty, but may also add interaction effort or leave incorrect assumptions uncorrected. The study examines these possible mechanisms. Their effects in this system remain untested.
+
+\clearpage
+\section{Aim and research questions}\label{sec:questions}
+The aim is to produce context-qualified architectural design knowledge for mobile decision support using artificial intelligence (AI). The application context is the comparison of e-waste pathways.
+\begin{description}\raggedright
+\item[RQ1. Contextual applicability.] Under which documented context constraints are selected architectural tactics from existing ML-enabled-systems research applicable to mobile e-waste decision support, and what adaptations do they require?
+\item[RQ2. Quality trade-offs.] \opp{O-05}{Across explicit architectural alternatives, which trade-offs in modifiability, consistency and explanation traceability follow from matched change scenarios, and what do supplementary scenarios reveal about privacy exposure and responsiveness?}
+\item[RQ3. Conditional design knowledge.] Which conditional architectural recommendations can be derived from the evaluation, and what boundary conditions limit their transfer to other mobile decision-support systems?
+\end{description}
+
+\opp{O-07}{The unit of analysis is a tactic applied in a particular design under a stated scenario. The first question concerns fit, the second concerns the mechanism and its cost, and the third concerns when that mechanism might be worth using. Each answer distinguishes a consequence of the design specification from a proposed effect that needs testing.}
+
+\oppsec{sec:scope}{Scope and contribution}
+The study investigates alternative allocations of decision state
+and explanation responsibilities across software components.
+It compares independent derivation of outcomes, explanations,
+and summaries with a shared, versioned decision record under
+matched change scenarios. The evaluation examines component
+dependencies, information-contract changes, state invalidation,
+and explanation traceability, including the coordination costs
+and failure opportunities associated with each alternative.
+
+\opp{O-01}{The two designs are specifications. Second Circuit is a Figma mockup of fictional decisions. It provides concrete examples of facts, reasons and omissions to inspect. Neither alternative has been implemented. Human expert reviews were requested but no responses arrived in time for analysis.} \PanelIntro
+
+\opp{O-03}{The proposed information contract specifies the facts, uncertainty states, reasons and identifiers that the software must supply. The study compares where responsibility for consistency lies under three changes and identifies when engineers could reuse or reject the contract. A rule reference alone cannot identify the condition that fired. A shared decision alone cannot establish that the decision is still current. Chapters~\ref{ch:architecture} and~\ref{ch:results} develop these two distinctions and Chapter~\ref{ch:discussion} considers their limits.}

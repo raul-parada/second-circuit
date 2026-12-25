@@ -1,0 +1,15 @@
+Table~\ref{tab:contract} describes the proposed \field{DecisionRecord} in D1. In D0 each view must derive the corresponding information independently. ID denotes an identifier. The review motivates separating the value a person reports from what has been verified about the device. A known report can describe an unknown condition. For example, the software can know that the answer was \emph{None reported} while the physical safety of the phone remains unknown.
+
+\begin{table}[htbp]\centering\tighttable
+\caption{Proposed decision record and view obligations}\label{tab:contract}
+\begin{tabularx}{\linewidth}{@{}L{.27\linewidth}YY@{}}\toprule
+Field group & Proposed representation & Consumer obligation\\\midrule
+Identity & Case ID, input revision, decision ID and schema version & Read the same case and revision for each projection.\\
+Reported facts & Typed power and concern answers, source and identification method & Preserve \emph{Not sure}. Request an unanswered required fact.\\
+Derivation & Rule ID, version, branch ID, outcome code, reason codes and references to facts & Show which condition determined the result, including why advice was withheld.\\
+Limits & Unknown fields, unverified claims and material caveats & Retain relevant unknowns even in the closing summary.\\
+Actions & Applicable options, optional order and basis, next step and optional service reference & Distinguish correction from guidance. Omit a service absent from the case.\\
+Evidence & Versioned evidence references, assumptions, expiry and validity state & Suppress a dependent comparison when its basis is unavailable.\\\bottomrule
+\end{tabularx}\end{table}
+
+For Case B a proposed record refers to the reported power answer Yes and the safety answer Not sure. Its branch is insufficient information, its reason refers to the uncertain safety report and its service reference is absent. For Case C the reason refers to the reported concern even though power is unknown. A reason code and a field reference allow a summary to shorten the explanation without changing which fact determined it. The identifiers in this proposal are design requirements. The snapshots show only the shared rule label and explanatory text.
