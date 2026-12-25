@@ -1,0 +1,22 @@
+set,screen,name,guide_page,pdf,left_pt,bottom_pt,right_pt,top_pt,guide_rgb_sha256
+guide,A01,Introduction,4,A03_condition.pdf,0,2990,402,3946,70b5260dc29e8873b4eac123a60a88cdf6974569bfaab187c86a3a98f36c8f8c
+guide,A02,Device selection,5,A03_condition.pdf,466,2966,868,3946,206ba3bfee201b893086cd9cba485dd65abf58abdeed9f45825de16cc39a648d
+guide,A03,Condition questions,6,A03_condition.pdf,932,3024,1334,3946,b36fc0aeb7f3367218489062b16c767e572a77c5d0f568034846bfc6226d6973
+guide,A04,Pathway comparison,7,A03_condition.pdf,1398,2898,1800,3946,92a0d79c4bc9c3e0a42c07a6dd877fa31db43c05706823f5cc144af15aa3d933
+guide,A05,Suggested next step,8,A03_condition.pdf,1864,2968,2266,3946,0c9f3fd4f4f034776d92e3a308971d5058c268368ae1f3771b8009e28ff49ea7
+guide,A06,Decision details,9,A03_condition.pdf,1398,332,1800,1463,e2536900f3b96e9d3c9c2f4b44cee9ed300f0aadf739863a0542a2b59470e9a9
+guide,A07,Environmental context,10,A03_condition.pdf,2330,2983,2732,3946,d274f183e17476f5f57d48b3fdeb3e4b479cf9f8a018c5dfd21e2671a878f630
+guide,A08,Fictional service,11,A03_condition.pdf,2796,2975,3198,3946,bb91a2a06bf009ceaf399e626bdcb443f5794c254141b04613d87c1ab8bdb587
+guide,A09,Main summary,12,A03_condition.pdf,3262,2863,3664,3946,7a360369e8967462f88cf74dda9d9aa9e763c4303725d4d0b3a215eb5bc588ad
+guide,B01,Unknown safety: outcome,13,A03_condition.pdf,932,1731,1334,2826,9795f3af560d28c633c4fcad711296d8214be9c3891d34304a4204876a387057
+guide,B02,Unknown safety: decision details,14,A03_condition.pdf,5102,331,5504,1463,8f2f3189d97b076a8376a90a7c67f5a8668ad13931cdb3efbc87ecced22f1d10
+guide,C01,Reported concern: outcome,15,A03_condition.pdf,0,429,402,1463,6a698ae410cc6b63ee663a6de163dcab217ee0891a0fa20af50288bd08e3ddf3
+guide,C02,Reported concern: decision details,16,A03_condition.pdf,4170,331,4572,1463,fce7246eda3b368f0eb9f85ec8940d9e9fa59d28e8a4cab9bfce0c742c156c01
+guide,C03,Reported concern: summary,17,A03_condition.pdf,1864,429,2266,1463,7c1485b65f87a26df76e61da0d8cadd00a6e949235d0599d8ce3babbea2e9e35
+thesis,A03,A03_condition,,A03_condition.pdf,932,2946,1334,3946,
+thesis,A05,A05_outcome,,A05_outcome.pdf,1864,2946,2266,3946,
+thesis,A06,A06_details,,A06_details.pdf,1398,324,1800,1464,
+thesis,A07,A07_environment,,A07_environment.pdf,2330,2946,2732,3946,
+thesis,B01,B01_unknown,,B01_unknown.pdf,932,1706,1334,2826,
+thesis,C01,C01_concern,,C01_concern.pdf,0,424,402,1464,
+thesis,Rules,rules_researcher,,rules_researcher.pdf,3704,204,4106,1464,
